@@ -3,15 +3,15 @@ id: 534i3n120q
 stato: in-stesura
 ---
 
-Ho strisciato fin qui come un verme che si nutre si questa terra, per insozzarla defecando. Sono carponi con le ginocchia e i palmi insudiciati da un misto di fango e linfa. Mi trovo ai piedi di un'orribile creatura mentre riecheggia in lontananza la sua voce tronfia che vomita parole, odio e rimpianto. Tutto il resto è sfocato, vedo solo i palmi delle mie mani.
+Ho strisciato fin qui come un verme che si nutre di questa terra, per insozzarla con le sue feci. Sono carponi con le ginocchia e i palmi insudiciati da un misto di fango e linfa. Mi trovo ai piedi di un'orribile creatura mentre riecheggia in lontananza la sua voce tronfia che vomita parole, odio e rimpianto. Tutto il resto è sfocato, vedo solo i palmi delle mie mani.
 
-Lo supplico, ancora una volta, di fermarsi e lui sputa la sua ira dalle fauci, me la ritrovo sul viso. Raccolgo le forze, mentre mi ripulisco, per quest'ultima arringa.
+Lo supplico, ancora una volta, di fermarsi e lui sputa la sua ira dalle fauci, me la ritrovo sul viso. Mi pulisco e raccolgo le forze per quest'ultima arringa.
 
 "Bardarok, basta! Abbi pietà."
 
 La creatura con passo pesante disegna intorno a me un cerchio con i rami che gli escono dal tronco.
 
-La sua voce cavernosa proviene da una cavità putrescente scavata nel tempo dai funghi. Sento tutto il peso del suo biasimo attraverso le frasche che come braccia sono puntate contro di me. Tuona la sua requisitoria.
+La sua voce cavernosa proviene da una cavità putrescente scavata nel tempo dai funghi. Sento tutto il peso del suo biasimo attraverso le frasche che come braccia punta contro di me. Tuona la sua requisitoria.
 
 ---
 
