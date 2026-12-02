@@ -51,7 +51,7 @@ Ed ecco che le mani tornano a bruciarmi come allora, eppure volevo solo che gli 
 
 Ricordo bene il terrore, la mia casa fu spezzata in due; non quella da contadino, oramai vivevo in un bel palazzo. Temetti per i miei figli, la terra si rivoltò per la prima volta contro di me. Capii subito cosa significava, ogni faglia nel terreno rappresentava un mio peccato. Era lì per me, come un avviso fisso sulla porta di casa.
 
-Gli anni passarono, quando un giorno il minore dei miei figli venne a chiedermi una una pecorelle identica a quella amata dall'altro. Non uguale, identica. Studiai, provai e dopo tanto così feci una copia esatta. Da quel giorno giocare con i tasti della natura fu facile, finché non venne lui. Bardarok si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo fatto. Riuscii a calmarlo, quella volta, solo promettendo che avrei fatto un passo indietro. Avevo superato il limite anche se solo per viziare la mia progenie. Quello era il suo ultimatum non potevo più infrangerlo.
+Gli anni passarono, quando un giorno il minore dei miei figli venne a chiedermi una una pecorella identica a quella amata dall'altro. Non uguale, identica. Studiai, provai e dopo tanto così feci una copia esatta. Da quel giorno giocare con i tasti della natura fu facile, finché non venne lui. Bardarok si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo fatto. Riuscii a calmarlo, quella volta, solo promettendo che avrei fatto un passo indietro. Avevo superato il limite anche se solo per viziare la mia progenie. Quello era il suo ultimatum non potevo più infrangerlo.
 
 Se sono qui ora è per questo, infransi anche quest'ultimo avviso. 
 
@@ -67,7 +67,7 @@ Il fiato freddo della morte soffia alle mie orecchie gelando le mie vene, il mio
 
 "Stolto, dovevi pensare all'eredità che avresti lasciato ai tuoi figli invece di soddisfare capricci infantili. Ora delle tue azioni renderai conto davanti a questa giuria."
 
-Piante putrescenti, frutti alterati e zolle di terra inaridite compaiono ora alle spalle di Bardarok come sfocate immagini di un tempo passato, anime dannate che urlano vendetta e che sono venuti ad assistere all'esecuzione capitale.
+Piante putrescenti, frutti alterati e zolle di terra inaridite compaiono ora alle spalle di Bardarok come sfocate immagini di un tempo passato, anime dannate che urlano vendetta e che sono venute ad assistere all'esecuzione capitale.
 
 "Colpevole, sono colpevole di aver amato oltre ogni misura, colpevole di non essermi mai arreso ad ogni malattia o problema, colpevole di operare per gli altri."
 
@@ -75,13 +75,13 @@ Piante putrescenti, frutti alterati e zolle di terra inaridite compaiono ora all
 
 "Sei sì colpevole di non guardare più al di là del tuo naso. Sei come un parassita che infesta una creatura in equilibrio e bellezza ma che per proprio vizio riduce allo sfinimento. Questo è il tuo ultimo atto."
 
-Al termine di quelle parole le radici di Bardarok si sollevano lungo il suolo smuovendo le zolle asfittiche di terreno, catturano la mia attenzione. Si dirigono dirette verso casa, verso la mia famiglia. Bitorzolute si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove ho coltivato il mio amore per tutti loro. Da lì vedo che avvolgono due figure, il terrore blocca il mio respiro, sono proprio loro. I miei figli avvinghiati tra quelle radici, radici della Madre terra che mi sorressero nel mio momento più buio ora erano venute a riscuotere il tributo per i peccati che avevo commesso. Ecco che si avvicinano di fronte a me, ricado carponi dalla disperazione. 
+Al termine di quelle parole le radici di Bardarok si sollevano lungo il suolo smuovendo le zolle asfittiche di terreno, catturano la mia attenzione. Si dirigono verso casa, verso la mia famiglia. Bitorzolute si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove ho coltivato il mio amore per tutti loro. Da lì vedo che avvolgono due figure, il terrore blocca il mio respiro, sono proprio loro. I miei figli avvinghiati tra quelle radici, radici della Madre terra che mi sorressero nel mio momento più buio ora erano venute a riscuotere il tributo per i peccati che avevo commesso. Ecco che si avvicinano di fronte a me, ricado carponi dalla disperazione. 
 
 "Fermo, prendi me, prendi solo me! Loro sono innocenti, io ho infranto il sigillo del nostro patto. È stata solo vanità, erano così felici, volevo che potessero esserlo più a lungo. Ho lavorato per allungare loro la vita, ho toccato tasti che non avrei dovuto suonare."
 
 "La sentenza è data: morte!"
 
-A pochi palmi dal mio viso Bardarok con le sue radici si insinua dentro di loro invadendo i polmoni, bloccando il respiro fermando ogni battito del cuore. Uno dopo l'altro la fiamma della vita si spegne. Ogni speranza si scioglie sotto le mie lacrime. I loro corpi avizzivano, in pochi secondi sui loro corpi si sono formati i segni di anni di vita. Dopo solo pochi battiti di palpebra i loro capelli erano già ingrigiti e poco dopo ancora solo cenere.
+A pochi palmi dal mio viso Bardarok con le sue radici si insinua dentro di loro invadendo i polmoni, bloccando il respiro fermando ogni battito del cuore. Uno dopo l'altro la fiamma della vita si spegne. Ogni speranza si scioglie sotto le mie lacrime. I loro corpi avvizzivano, in pochi secondi sui loro corpi si sono formati i segni di anni di vita. Dopo solo pochi battiti di palpebra i loro capelli erano già ingrigiti e poco dopo ancora solo cenere.
 
 "Le tue ultime parole, alchimista".
 
