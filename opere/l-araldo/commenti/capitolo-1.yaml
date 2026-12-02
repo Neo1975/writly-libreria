@@ -1,2 +1,11 @@
 # Commenti al capitolo (Writly). Ogni commento cita il passaggio a cui si riferisce.
-commenti: []
+commenti:
+  - id: c5f4l2w6
+    tipo: autore
+    autore: Neo1975
+    creato: 2026-12-02T17:51:40.976Z
+    citazione: '"Colpevole, sono colpevole di aver amato oltre ogni misura, colpevole di non essermi mai arreso ad ogni malattia o problema, colpevole di operare per gli altri."'
+    prima: i ad assistere all'esecuzione capitale.
+    dopo: '"Sei sì colpevole di non guardare più a'
+    testo: forse va esteso
+    risolto: false
