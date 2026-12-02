@@ -75,11 +75,17 @@ Piante putrescenti, frutti alterati e zolle di terra inaridite compaiono ora all
 
 "Sei sì colpevole di non guardare più al di là del tuo naso. Sei come un parassita che infesta una creatura in equilibrio e bellezza ma che per proprio vizio riduce allo sfinimento. Questo è il tuo ultimo atto."
 
-Le radici di Bardarok si sollevano lungo il suolo smuovendo le zolle asfittiche di terreno, catturano la mia attenzione seguendo il loro tragitto puntano dirette verso casa mia, verso la mia famiglia. Radici bitorzolute si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove ho coltivato il mio amore per tutti loro. Da lì vedo che avvolgono due figure, il terrore blocca il mio respiro, sono proprio loro. I miei figli avvinghiati tra quelle radici, radici della Madre terra che mi sorressero nel mio momento più buio ora erano venute a riscuotere i peccati che avevo commesso. Ecco che si avvicinano di fronte a me, ricado carponi dalla disperazione. A pochi palmi dal mio viso Bardarok si insinua dentro di loro invadendo i polmoni, bloccando il respiro fermando ogni battito del cuore. Uno dopo l'altro la fiamma della vita si spegne. Ogni speranza si scioglie sotto le mie lacrime.
+Al termine di quelle parole le radici di Bardarok si sollevano lungo il suolo smuovendo le zolle asfittiche di terreno, catturano la mia attenzione. Si dirigono dirette verso casa, verso la mia famiglia. Bitorzolute si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove ho coltivato il mio amore per tutti loro. Da lì vedo che avvolgono due figure, il terrore blocca il mio respiro, sono proprio loro. I miei figli avvinghiati tra quelle radici, radici della Madre terra che mi sorressero nel mio momento più buio ora erano venute a riscuotere il tributo per i peccati che avevo commesso. Ecco che si avvicinano di fronte a me, ricado carponi dalla disperazione. 
+
+"Fermo, prendi me, prendi solo me! Loro sono innocenti, io ho infranto il sigillo del nostro patto. È stata solo vanità, erano così felici, volevo che potessero esserlo più a lungo. Ho lavorato per allungare loro la vita, ho toccato tasti che non avrei dovuto suonare."
+
+"La sentenza è data: morte!"
+
+A pochi palmi dal mio viso Bardarok con le sue radici si insinua dentro di loro invadendo i polmoni, bloccando il respiro fermando ogni battito del cuore. Uno dopo l'altro la fiamma della vita si spegne. Ogni speranza si scioglie sotto le mie lacrime. I loro corpi avizzivano, in pochi secondi sui loro corpi si sono formati i segni di anni di vita. Dopo solo pochi battiti di palpebra i loro capelli erano già ingrigiti e poco dopo ancora solo cenere.
 
 "Le tue ultime parole, alchimista".
 
-Le radici adesso avvinghiavano il mio torace salendo sul collo e penetrandomi dalle narici. Ora toccava a me.
+Le radici adesso avvinghiano il mio torace salendo sul collo e penetrandomi dalle narici. Ora tocca a me, quali parole potrò mai dirgli.
 
 "Terra alla terra, cenere alla cenere. Racconta di me a chi verrà... farà meglio."
 
