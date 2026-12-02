@@ -49,7 +49,9 @@ Ed ecco che le mani tornano a bruciarmi come allora, eppure volevo solo che gli 
 
 "Terza Accusa: Tradimento. Hai beffeggiato i nostri avvisi, anche quando la terra tremò".
 
-Ricordo bene il terrore, la mia casa fu spezzata in due; non quella da contadino, oramai vivevo in un bel palazzo. Temetti per i miei figli, la terra si rivoltò per la prima volta contro di me. Capii subito cosa significava, ma l'amore per la famiglia mi tentò lo stesso. Il maggiore adorava una pecorella bianca, ma il più piccolo ne era invidioso e ne voleva una identica per lui. Così feci. Da quel giorno giocare con i tasti della natura fu facile, finché non venne lui. Bardarok si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo fatto. Riuscii a calmarlo, quella volta, solo promettendo che avrei fatto un passo indietro. Avevo superato il limite anche se solo per viziare la mia progenie. Quello era il suo ultimatum non potevo più infrangerlo.
+Ricordo bene il terrore, la mia casa fu spezzata in due; non quella da contadino, oramai vivevo in un bel palazzo. Temetti per i miei figli, la terra si rivoltò per la prima volta contro di me. Capii subito cosa significava, ogni faglia nel terreno rappresentava un mio peccato. Era lì per me, come un avviso fisso sulla porta di casa.
+
+Gli anni passarono, quando un giorno il minore dei miei figli venne a chiedermi una una pecorelle identica a quella amata dall'altro. Non uguale, identica. Studiai, provai e dopo tanto così feci una copia esatta. Da quel giorno giocare con i tasti della natura fu facile, finché non venne lui. Bardarok si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo fatto. Riuscii a calmarlo, quella volta, solo promettendo che avrei fatto un passo indietro. Avevo superato il limite anche se solo per viziare la mia progenie. Quello era il suo ultimatum non potevo più infrangerlo.
 
 Se sono qui ora è per questo, infransi anche quest'ultimo avviso. Anni dopo, sempre preoccupandomi per i miei figli studiai un modo per allungare la loro felice vita così che potessero esserlo ancora più.
 
