@@ -53,15 +53,15 @@ Ricordo bene il terrore, la mia casa fu spezzata in due; non quella da contadino
 
 Gli anni passarono, quando un giorno il minore dei miei figli venne a chiedermi una una pecorelle identica a quella amata dall'altro. Non uguale, identica. Studiai, provai e dopo tanto così feci una copia esatta. Da quel giorno giocare con i tasti della natura fu facile, finché non venne lui. Bardarok si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo fatto. Riuscii a calmarlo, quella volta, solo promettendo che avrei fatto un passo indietro. Avevo superato il limite anche se solo per viziare la mia progenie. Quello era il suo ultimatum non potevo più infrangerlo.
 
-Se sono qui ora è per questo, infransi anche quest'ultimo avviso. Anni dopo, sempre preoccupandomi per i miei figli studiai un modo per allungare la loro felice vita così che potessero esserlo ancora più.
+Se sono qui ora è per questo, infransi anche quest'ultimo avviso. 
 
 ---
 
-"Alchimista, dovrai smettere di manipolare la natura stessa che ti ha donato il sapere di aiutare gli altri. Abbandona ogni via, dimentica e torna il contadino che eri. La Madre ti aveva scelto per il tuo cuore, era da tempo che ti osservava. Torna l'uomo che eri, torna a lavorare la terra, torna ad accarezzare i fiori e l'erba... Ricordi queste parole?"
+"Alchimista, dovrai smettere di manipolare la natura stessa che ti ha donato il sapere di aiutare gli altri. Abbandona ogni via, dimentica e torna il contadino che eri. La Madre ti scelse per il tuo cuore, era da tempo che ti osservava. Torna l'uomo che eri, torna a lavorare la terra, torna ad accarezzare i fiori e l'erba... Ricordi queste parole?"
 
 Ogni suono che usciva da quel tronco putrescente era una lama di verità che si conficcava nel mio cuore. Tutto ciò che aveva appena detto era quello che mi ripetevo: torna il contadino di una volta, accarezza l'erba. Queste abilità mi inebriavano, sapevo di poter fare e dunque facevo.
 
-"Se non smetti subito verrò e mieterò con la mia falce i tuoi cari e te... ricordi anche queste?"
+"... se non smetti subito verrò e mieterò con la mia falce i tuoi cari e te... ricordi anche queste?"
 
 Il fiato freddo della morte soffia alle mie orecchie gelando le mie vene, il mio cuore perde qualche battito. È qui per questo.
 
@@ -69,11 +69,11 @@ Il fiato freddo della morte soffia alle mie orecchie gelando le mie vene, il mio
 
 Piante putrescenti, frutti alterati e zolle di terra inaridite compaiono ora alle spalle di Bardarok come sfocate immagini di un tempo passato, anime dannate che urlano vendetta e che sono venuti ad assistere all'esecuzione capitale.
 
-"Colpevole, sono colpevole di aver amato oltre ogni misura, colpevole di non essermi mai arreso ad ogni malattia o problema, colpevole di operare per gli altri"
+"Colpevole, sono colpevole di aver amato oltre ogni misura, colpevole di non essermi mai arreso ad ogni malattia o problema, colpevole di operare per gli altri."
 
 ---
 
-"Stolto, basta! Sei sì colpevole di non guardare più al di là del tuo naso. Sei come un parassita che infesta una creatura in equilibrio e bellezza ma che per proprio vizio riduce allo sfinimento. Questo è il tuo ultimo atto."
+"Sei sì colpevole di non guardare più al di là del tuo naso. Sei come un parassita che infesta una creatura in equilibrio e bellezza ma che per proprio vizio riduce allo sfinimento. Questo è il tuo ultimo atto."
 
 Le radici di Bardarok si sollevano lungo il suolo smuovendo le zolle asfittiche di terreno, catturano la mia attenzione seguendo il loro tragitto puntano dirette verso casa mia, verso la mia famiglia. Radici bitorzolute si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove ho coltivato il mio amore per tutti loro. Da lì vedo che avvolgono due figure, il terrore blocca il mio respiro, sono proprio loro. I miei figli avvinghiati tra quelle radici, radici della Madre terra che mi sorressero nel mio momento più buio ora erano venute a riscuotere i peccati che avevo commesso. Ecco che si avvicinano di fronte a me, ricado carponi dalla disperazione. A pochi palmi dal mio viso Bardarok si insinua dentro di loro invadendo i polmoni, bloccando il respiro fermando ogni battito del cuore. Uno dopo l'altro la fiamma della vita si spegne. Ogni speranza si scioglie sotto le mie lacrime.
 
