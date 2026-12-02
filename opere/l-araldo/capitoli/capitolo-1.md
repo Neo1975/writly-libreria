@@ -19,7 +19,7 @@ La sua voce cavernosa proviene da una cavità putrescente scavata nel tempo dai 
 
 Certo il sigillo, lo ricordo bene, lavoravo ancora come contadino presso i Meist. Al tempo queste mani accarezzavano i fiori e l'erba nei prati, ma un giorno i miei figli contrassero una malattia incurabile, secondo lo speziale. Disperato, tra le lacrime, corsi senza una meta finché l'oscurità non mi avvolse. Mi risvegliai sorretto dalle radici di un tasso nel fondo di un'oscura buca nel bosco. Una voce dalle fronde dell'albero mi parlò.
 
-"Ecco contadino, se vorrai, il mio dono. Potrai curare gli altri, ma giura che userai ciò che ti insegnerò senza piegarlo a tuo vantaggio."
+"Ecco contadino, se vorrai, il mio dono: potrai curare gli altri, ma giura che userai ciò che ti insegnerò senza piegarlo a tuo vantaggio."
 
 Non potevo volere di più quel giorno.
 
@@ -27,9 +27,9 @@ Non potevo volere di più quel giorno.
 
 Un sigillo dorato fatto di cerchi concentrici con al centro un ramo di ulivo si illuminò scaldandomi in quella fredda e umida buca.
 
-"Cogli le mie bacche, e preparale con attenzione..."
+"Cogli ora le mie bacche, e preparale con attenzione..."
 
-Dopo aver appreso la ricetta corsi senza fiato verso casa ripassando ogni indicazione su cosa tenere, cosa scartare e come fare. Due giorni dopo il sole tornò a splendere in famiglia.
+Mentre la ricetta mi si rimescolava in testa, corsi senza fiato verso casa. Passai i giorni seguenti al loro capezzale. La gioia fu immensa quando, illuminato dalla luce dell'alba, il maggiore mi svegliò prendendomi la mano con il suo animale di pezza sottobraccio.
 
 Da allora fui l'alchimista.
 
@@ -41,7 +41,7 @@ Da allora fui l'alchimista.
 
 "Come osi mentire anche ora! Hai prosciugato la terra. Hai preso il controllo degli elementi per manipolare a tuo piacimento i miei fratelli. Li hai poi venduti a tuo tornaconto."
 
-Ed ecco che le mani tornano a bruciarmi come allora, eppure volevo solo che gli altri fossero felici, che i miei figli potessero mangiare fragole con la neve. Il sigillo che portavo me lo diceva chiaro: ardeva sempre più forte. Ho provato tutti gli unguenti, le fasciature e le lozioni che avevo appreso per nasconderlo a me stesso e agli altri.
+Ed ecco che le mani tornano a bruciarmi come allora, eppure volevo solo che gli altri fossero felici, che i miei figli potessero mangiare fragole con la neve. Il sigillo che portavo me lo diceva chiaro: ardeva ogni giorno sempre più forte. Ho provato tutti gli unguenti, le fasciature e le lozioni che avevo appreso per nasconderlo a me stesso e agli altri. Sapevo che era un segnale, che sbagliavo, ma non mi sono mai fermato.
 
 "Il tuo risultato: figli della terra che marciscono. Campi ingrigiti ed esanimi oramai infruttiferi. Hai creato una stirpe incestuosa mischiando piante, animali e uomini. Ti abbiamo avvisato, ma siamo stati ignorati. Io sono uno dei tuoi figli, alchimista."
 
