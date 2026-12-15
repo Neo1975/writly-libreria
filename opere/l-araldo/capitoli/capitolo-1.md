@@ -79,7 +79,7 @@ Al termine di quelle parole le radici di Bardarok si sollevano lungo il suolo sm
 
 "La sentenza è data: morte!"
 
-A pochi palmi dal mio viso Bardarok con le sue radici si insinua dentro di loro invadendo i polmoni, bloccando il respiro fermando ogni battito del cuore. Uno dopo l'altro la fiamma della vita si spegne. Ogni speranza si scioglie sotto le mie lacrime. I loro corpi avvizzivano, in pochi secondi sui loro corpi si sono formati i segni di anni di vita. Dopo solo pochi battiti di palpebra i loro capelli erano già ingrigiti e poco dopo ancora solo cenere.
+A pochi palmi dal mio viso Bardarok con le sue radici si insinua dentro di loro invadendo i polmoni, bloccando il respiro fermando ogni battito del cuore. Uno dopo l'altro la fiamma della vita si spegne. Ogni speranza si scioglie sotto le mie lacrime. I loro corpi avvizziscono: in pochi secondi sui loro corpi compaiono i segni di anni di vita. Dopo solo pochi battiti di palpebra i loro capelli erano già ingrigiti e poco dopo ancora solo cenere.
 
 "Le tue ultime parole, alchimista".
 
