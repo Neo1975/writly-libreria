@@ -47,25 +47,21 @@ Ed ecco che le mani tornano a bruciarmi come allora, eppure volevo solo che gli 
 
 Ricordo bene il terrore, la mia casa fu spezzata in due; non quella da contadino, oramai vivevo in un bel palazzo. Temetti per i miei figli, la terra si rivoltò per la prima volta contro di me. Capii subito cosa significava, ogni faglia nel terreno rappresentava un mio peccato. Era lì per me, come un avviso affisso sulla porta di casa.
 
-Gli anni passarono e i miei ragazzi si litigavano l'amore per una delle nostre pecorelle: Bianchina che però era stata promessa al più grande. L'altro, in lacrime, supplicò di avere anch'egli la stessa pecora. Fu così che imparai i tasti più intimi della natura, i mattoni stessi della vita, ne feci una copia identica. Fu allora che Bardarok si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo fatto. Riuscii a calmarlo, quella volta, giurando che avrei fatto un passo indietro. Quello era il suo ultimatum non potevo più infrangerlo.
+Il passo decisivo lo feci qualche anno più tardi: i miei ragazzi si litigavano l'amore per una delle nostre pecorelle: Bianchina udendo promessa al più grande. L'altro, in lacrime, supplicò di avere anch'egli la stessa pecora. Fu così che imparai i tasti più intimi della natura, i mattoni stessi della vita, ne feci una copia identica. Fu allora che Bardarok si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo fatto. Riuscii a calmarlo, quella volta, giurando che avrei fatto un passo indietro. Quello era l'ultimatum che mi consegnò: non potevo più infrangerlo pena la morte.
 
-Se sono qui ora è per questo, infransi anche quest'ultimo avviso. 
+Infransi anche quest'ultimo avviso. 
 
 ---
 
-"Alchimista, dovrai smettere di manipolare la natura stessa che ti ha donato il sapere di aiutare gli altri. Abbandona ogni via, dimentica e torna il contadino che eri. Torna a lavorare la terra, torna ad accarezzare i fiori e l'erba... Ricordi queste parole?"
+"Alchimista, dovrai smettere di manipolare la natura stessa che ti ha donato il sapere di aiutare gli altri. Dimentica e torna il contadino che eri. Torna a lavorare la terra, torna ad accarezzare i fiori e l'erba... se non smetti subito verrò e mieterò con la mia falce i tuoi cari e te... Ricordi queste parole?"
 
-Ogni suono che usciva da quel tronco putrescente era una lama di verità che si conficcava nel mio cuore. Tutto ciò che aveva appena detto era quello che mi ripetevo: torna il contadino di una volta, accarezza l'erba. Queste abilità mi inebriavano, sapevo di poter fare e dunque facevo.
+Ogni suono si conficcava nel mio cuore come lame di verità. Tutto ciò che aveva appena detto era quello che mi ripetevo: torna il contadino di una volta, accarezza l'erba, però queste abilità mi inebriavano: sapevo di poter fare e dunque facevo.
 
-"... se non smetti subito verrò e mieterò con la mia falce i tuoi cari e te... ?"
-
-È qui per questo.
-
-"Stolto, dovevi pensare all'eredità che avresti lasciato ai tuoi figli invece di soddisfare capricci egoistici. Ora delle tue azioni renderai conto davanti a questa giuria."
+"Stolto, dovevi pensare all'eredità che avresti lasciato ai tuoi figli invece di soddisfare capricci. Ora delle tue azioni renderai conto davanti a questa giuria."
 
 Piante putrescenti, frutti alterati e zolle di terra inaridite compaiono ora alle spalle di Bardarok come sfocate immagini di un tempo passato, anime dannate che urlano vendetta e che sono venute ad assistere all'esecuzione capitale.
 
-"Colpevole, sono colpevole di aver amato oltre ogni misura, colpevole di non essermi mai arreso ad ogni malattia o problema, colpevole di operare per gli altri."
+"Colpevole, sono colpevole di aver amato oltre ogni misura, colpevole di non essermi mai arreso ad ogni malattia, colpevole di operare per gli altri, anche se a volte senza la tua lungimiranza"
 
 ---
 
