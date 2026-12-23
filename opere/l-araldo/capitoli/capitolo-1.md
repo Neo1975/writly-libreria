@@ -51,7 +51,7 @@ Infransi anche quest'ultimo avviso quando introfulai le mie ossuta dita dentro i
 
 ---
 
-"Alchimista, dovrai smettere di manipolare la natura stessa che ti ha donato il sapere di aiutare gli altri. Dimentica e torna il contadino che eri. Torna a lavorare la terra, torna ad accarezzare i fiori e l'erba... se non smetti subito verrò e mieterò con la mia falce i tuoi cari e te... Ricordi queste parole?"
+"Alchimista, smetti di manipolare la natura stessa che ti ha donato il sapere di aiutare gli altri. Dimentica e torna il contadino che eri. Torna a lavorare la terra e a accarezzare i fiori e l'erba... altrimenti verrò e mieterò con la mia falce i tuoi cari e te... Ricordi queste parole?"
 
 Ogni suono si conficcava nel mio cuore come lame di verità. Tutto ciò che aveva appena detto era quello che mi ripetevo: torna il contadino di una volta, accarezza l'erba, però queste abilità mi inebriavano. Sapevo di poter fare e dunque facevo.
 
@@ -63,7 +63,7 @@ Piante putrescenti, frutti alterati e zolle di terra inaridite compaiono ora all
 
 ---
 
-"Sei sì colpevole di non guardare più al di là del tuo naso. Voi umani siete dei parassiti che devono essere estirpati. Non sei riuscito a creare un patto di convivenza con gli altri esseri viventi."
+"Sei sì colpevole di non guardare più al di là del tuo naso. Voi umani siete dei parassiti che devono essere estirpati. Non sei riuscito a mantenere il patto di convivenza con gli altri esseri viventi."
 
 Al termine di quelle parole le radici di Bardarok si sollevano lungo il suolo smuovendo le zolle asfittiche di terreno. Si dirigono verso casa, verso la mia famiglia. Bitorzolute si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove ho coltivato il mio amore per tutti loro. Le radici tornano fulminee mentre avvolgono due figure, trattengo il respiro in una soffocata preghiera. Sono proprio loro. I miei figli avvinghiati tra quelle radici, radici della Madre terra che mi sorressero nel mio momento più buio ora erano venute a riscuotere il tributo per i peccati che avevo commesso attraverso il suo araldo. Ecco che si avvicinano di fronte a me, ricado carponi dalla disperazione. 
 
