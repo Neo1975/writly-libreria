@@ -1,6 +1,6 @@
 ---
 id: 534i3n120q
-stato: in-stesura
+stato: scritto
 ---
 
 Come un verme che si nutre della terra e la insozza con le sue feci ho strisciato verso il mio patibolo. Carponi, con ginocchia e palmi insudiciati da un misto di fango e linfa, mi trovo ai piedi di un'orribile creatura. In lontananza riecheggia la sua voce tronfia che vomita parole, odio e rimpianto. Tutto il resto è sfocato, vedo solo i palmi delle mie mani. Sputa la sua ira dalle fauci e me la ritrovo sul viso. Mi pulisco e raccolgo le forze per prepararmi a quest'ultima arringa.
