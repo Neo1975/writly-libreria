@@ -13,7 +13,7 @@ La creatura, con passo pesante, disegna intorno a me un cerchio con i rami che g
 
 "Io, prima araldo della Madre e ora il giudice sono qui per te! Prima accusa tradimento: hai infranto il sigillo."
 
-Certo il sigillo, lo ricordo bene, lavoravo ancora come contadino presso i Meist. Al tempo queste mani accarezzavano i fiori e l'erba nei prati, finché un giorno i miei figli contrassero una malattia incurabile, secondo lo speziale. Disperato, tra le lacrime, corsi senza meta nel bosco e caddi in una buca. Furono le radici di un tasso a sorreggermi in fondo a quell'oscura buca, poi una voce mi parlò.
+Certo il sigillo, lo ricordo bene, lavoravo ancora come contadino presso i Meist. Al tempo queste mani accarezzavano i fiori e l'erba nei prati, finché un giorno i miei figli contrassero una malattia incurabile, secondo lo speziale. Disperato, tra le lacrime, corsi senza meta nel bosco e caddi in una buca. Furono le radici di un tasso a sorreggermi in fondo a quell'oscuro luogo, poi una voce mi parlò.
 
 "Ecco contadino, se vorrai, il mio dono: potrai curare gli altri, ma giura che userai ciò che ti insegnerò senza piegarlo a tuo vantaggio."
 
@@ -43,7 +43,7 @@ Ed ecco che le mani tornano a bruciarmi come allora, eppure volevo solo che gli 
 
 ---
 
-"Terza Accusa: Hai depauperato la natura delle cose, con malizia hai infilato le tue dita in meccanismi che non ti ritardavano, anche quando la terra tremò".
+"Terza Accusa: Hai depauperato i doni della Madre, con malizia hai infilato le tue dita in meccanismi che non ti ritardavano, anche quando la terra tremò".
 
 Ricordo bene il terrore, la mia casa fu spezzata in due; non quella da contadino, oramai vivevo in un bel palazzo. Temetti per i miei figli, la terra si rivoltò per la prima volta contro di me era un avviso affisso sulla porta di casa. Anche allora tutto fu per asciugare le lacrime sul volto dei miei ragazzi: si litigavano l'amore per una delle nostre pecorella, Bianchina che però era promessa al più grande. L'altro mi supplicò di avere anch'egli la stessa pecora identica. Fu così che mi intrufolai nei tasti più intimi della natura, i mattoni stessi della vita. Riuscii infine a crearne una copia identica. Bardarok, così, si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo fatto. Lo calmai, quella volta, giurando che avrei fatto un passo indietro. Quello era l'ultimatum che mi consegnò: non potevo più infrangerlo pena la morte.
 
