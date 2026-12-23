@@ -33,7 +33,7 @@ Da allora fui l'alchimista.
 
 "Seconda accusa: Sfruttamento."
 
-"Ho sempre usato ciò che mi insegnasti per aiutare gli altri."
+"Ho sempre usato ciò che imparai per aiutare gli altri."
 
 "Come osi mentire anche ora! Hai prosciugato la terra. Hai preso il controllo degli elementi per manipolare a tuo piacimento i miei fratelli."
 
