@@ -3,7 +3,7 @@ id: 534i3n120q
 stato: in-stesura
 ---
 
-Come un verme che si nutre della terra e la insozza con le sue feci ho strisciato fino al mio patibolo. Carponi, con ginocchia e palmi insudiciati da un misto di fango e linfa, mi trovo ai piedi di un'orribile creatura. In lontananza riecheggia la sua voce tronfia che vomita parole, odio e rimpianto. Tutto il resto è sfocato, vedo solo i palmi delle mie mani. Sputa la sua ira dalle fauci e me la ritrovo sul viso. Mi pulisco e raccolgo le forze per prepararmi a quest'ultima arringa.
+Come un verme che si nutre della terra e la insozza con le sue feci ho strisciato verso il mio patibolo. Carponi, con ginocchia e palmi insudiciati da un misto di fango e linfa, mi trovo ai piedi di un'orribile creatura. In lontananza riecheggia la sua voce tronfia che vomita parole, odio e rimpianto. Tutto il resto è sfocato, vedo solo i palmi delle mie mani. Sputa la sua ira dalle fauci e me la ritrovo sul viso. Mi pulisco e raccolgo le forze per prepararmi a quest'ultima arringa.
 
 "Bardarok, basta! Abbi pietà."
 
@@ -43,21 +43,19 @@ Ed ecco che le mani tornano a bruciarmi come allora, eppure volevo solo che gli 
 
 ---
 
-"Terza Accusa: Hai depauperato ogni risorsa sbeffeggiando i nostri avvisi, anche quando la terra tremò".
+"Terza Accusa: Hai depauperato la natura delle cose, con malizia hai infilato le tue dita in meccanismi che non ti ritardavano, anche quando la terra tremò".
 
-Ricordo bene il terrore, la mia casa fu spezzata in due; non quella da contadino, oramai vivevo in un bel palazzo. Temetti per i miei figli, la terra si rivoltò per la prima volta contro di me. Capii subito cosa significava, ogni faglia nel terreno rappresentava un mio peccato. Era lì per me, come un avviso affisso sulla porta di casa.
+Ricordo bene il terrore, la mia casa fu spezzata in due; non quella da contadino, oramai vivevo in un bel palazzo. Temetti per i miei figli, la terra si rivoltò per la prima volta contro di me era un avviso affisso sulla porta di casa. Anche allora tutto fu per asciugare le lacrime sul volto dei miei ragazzi: si litigavano l'amore per una delle nostre pecorella, Bianchina che però era promessa al più grande. L'altro mi supplicò di avere anch'egli la stessa pecora identica. Fu così che mi intrufolai nei tasti più intimi della natura, i mattoni stessi della vita. Riuscii infine a crearne una copia identica. Bardarok, così, si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo fatto. Lo calmai, quella volta, giurando che avrei fatto un passo indietro. Quello era l'ultimatum che mi consegnò: non potevo più infrangerlo pena la morte.
 
-Il passo decisivo lo feci qualche anno più tardi: i miei ragazzi si litigavano l'amore per una delle nostre pecorelle: Bianchina udendo promessa al più grande. L'altro, in lacrime, supplicò di avere anch'egli la stessa pecora. Fu così che imparai i tasti più intimi della natura, i mattoni stessi della vita, ne feci una copia identica. Fu allora che Bardarok si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo fatto. Riuscii a calmarlo, quella volta, giurando che avrei fatto un passo indietro. Quello era l'ultimatum che mi consegnò: non potevo più infrangerlo pena la morte.
-
-Infransi anche quest'ultimo avviso. 
+Infransi anche quest'ultimo avviso quando introfulai le mie ossuta dita dentro i segreti custoditi dai miei figli.
 
 ---
 
 "Alchimista, dovrai smettere di manipolare la natura stessa che ti ha donato il sapere di aiutare gli altri. Dimentica e torna il contadino che eri. Torna a lavorare la terra, torna ad accarezzare i fiori e l'erba... se non smetti subito verrò e mieterò con la mia falce i tuoi cari e te... Ricordi queste parole?"
 
-Ogni suono si conficcava nel mio cuore come lame di verità. Tutto ciò che aveva appena detto era quello che mi ripetevo: torna il contadino di una volta, accarezza l'erba, però queste abilità mi inebriavano: sapevo di poter fare e dunque facevo.
+Ogni suono si conficcava nel mio cuore come lame di verità. Tutto ciò che aveva appena detto era quello che mi ripetevo: torna il contadino di una volta, accarezza l'erba, però queste abilità mi inebriavano. Sapevo di poter fare e dunque facevo.
 
-"Stolto, dovevi pensare all'eredità che avresti lasciato ai tuoi figli invece di soddisfare capricci. Ora delle tue azioni renderai conto davanti a questa giuria."
+"Stolto, dovevi pensare all'eredità che avresti lasciato ai tuoi figli invece di soddisfare solo capricci. Ora delle tue azioni renderai conto davanti a questa giuria."
 
 Piante putrescenti, frutti alterati e zolle di terra inaridite compaiono ora alle spalle di Bardarok come sfocate immagini di un tempo passato, anime dannate che urlano vendetta e che sono venute ad assistere all'esecuzione capitale.
 
@@ -65,21 +63,21 @@ Piante putrescenti, frutti alterati e zolle di terra inaridite compaiono ora all
 
 ---
 
-"Sei sì colpevole di non guardare più al di là del tuo naso. Sei come un parassita e devi essere estirpato."
+"Sei sì colpevole di non guardare più al di là del tuo naso. Voi umani siete dei parassiti che devono essere estirpati. Non sei riuscito a creare un patto di convivenza con gli altri esseri viventi."
 
-Al termine di quelle parole le radici di Bardarok si sollevano lungo il suolo smuovendo le zolle asfittiche di terreno. Si dirigono verso casa, verso la mia famiglia. Bitorzolute si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove ho coltivato il mio amore per tutti loro. Le radici avvolgono due figure, trattengo il respiro in una soffocata preghiera, sono proprio loro. I miei figli avvinghiati tra quelle radici, radici della Madre terra che mi sorressero nel mio momento più buio ora erano venute a riscuotere il tributo per i peccati che avevo commesso. Ecco che si avvicinano di fronte a me, ricado carponi dalla disperazione. 
+Al termine di quelle parole le radici di Bardarok si sollevano lungo il suolo smuovendo le zolle asfittiche di terreno. Si dirigono verso casa, verso la mia famiglia. Bitorzolute si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove ho coltivato il mio amore per tutti loro. Le radici tornano fulminee mentre avvolgono due figure, trattengo il respiro in una soffocata preghiera. Sono proprio loro. I miei figli avvinghiati tra quelle radici, radici della Madre terra che mi sorressero nel mio momento più buio ora erano venute a riscuotere il tributo per i peccati che avevo commesso attraverso il suo araldo. Ecco che si avvicinano di fronte a me, ricado carponi dalla disperazione. 
 
 "Fermo, prendi me, prendi solo me! Loro sono innocenti, io ho infranto il sigillo del nostro patto. È stata solo vanità, erano così felici, volevo che potessero esserlo più a lungo. Ho lavorato per allungare loro la vita, ho toccato tasti che non avrei dovuto suonare."
 
 "La sentenza è data: morte!"
 
-A pochi palmi dal mio viso Bardarok con le sue radici si insinua dentro di loro invadendo i polmoni, bloccando il respiro fermando ogni battito del cuore. Uno dopo l'altro la fiamma della vita si spegne. Ogni speranza si scioglie sotto le mie lacrime. I loro corpi avvizziscono: in pochi secondi sui loro corpi compaiono i segni di anni di vita. Dopo solo pochi battiti di palpebra i loro capelli erano già ingrigiti e poco dopo ancora solo cenere.
+A pochi palmi dal mio viso Bardarok con le sue radici si insinua dentro di loro invadendo i polmoni, bloccando il respiro fermando ogni battito del cuore. Uno dopo l'altro la fiamma della vita si spegne nei loro occhi. Ogni speranza si scioglie sotto le mie lacrime. I loro corpi avvizziscono: in pochi, sui loro corpi, compaiono i segni di anni di vita. Capelli ingrigiti, rughe sconcerti e poi solo cenere.
 
-"Le tue ultime parole, alchimista".
+"Le tue ultime parole, Alchimista".
 
-Le radici adesso avvinghiano il mio torace salendo sul collo e penetrandomi dalle narici. Ora tocca a me, quali parole potrò mai dirgli.
+Le radici adesso avvinghiano il mio torace salendo sul collo e penetrandomi dalle narici. Ora tocca a me, quali parole potrò mai dirgli?
 
-"Terra alla terra, cenere alla cenere. Racconta di me a chi verrà... farà meglio."
+"Bardarok, racconta di me a chi verrà... faranno meglio. Terra alla terra, cenere alla cenere."
 
 Nulla più.
 
