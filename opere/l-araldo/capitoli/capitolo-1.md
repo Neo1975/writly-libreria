@@ -33,7 +33,7 @@ Da allora fui l'alchimista.
 
 "Seconda accusa: Sfruttamento."
 
-"Ho sempre usato ciò che mi insegnasti per aiutare gli altri."
+"Ho sempre usato ciò che imparai per aiutare gli altri."
 
 "Come osi mentire anche ora! Hai prosciugato la terra. Hai preso il controllo degli elementi per manipolare a tuo piacimento i miei fratelli."
 
@@ -45,7 +45,7 @@ Ed ecco che le mani tornano a bruciarmi come allora, eppure volevo solo che gli 
 
 "Terza Accusa: Hai depauperato i doni della Madre, con malizia hai infilato le tue dita in meccanismi che non ti ritardavano, anche quando la terra tremò".
 
-Ricordo bene il terrore, la mia casa fu spezzata in due; non quella da contadino, oramai vivevo in un bel palazzo. Temetti per i miei figli, la terra si rivoltò per la prima volta contro di me era un avviso affisso sulla porta di casa. Anche allora tutto fu per asciugare le lacrime sul volto dei miei ragazzi: si litigavano l'amore per una delle nostre pecorella, Bianchina che però era promessa al più grande. L'altro mi supplicò di avere anch'egli la stessa pecora identica. Fu così che mi intrufolai nei tasti più intimi della natura, i mattoni stessi della vita. Riuscii infine a crearne una copia identica. Bardarok, così, si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo fatto. Lo calmai, quella volta, giurando che avrei fatto un passo indietro. Quello era l'ultimatum che mi consegnò: non potevo più infrangerlo pena la morte.
+Ricordo bene il terrore, la mia casa fu spezzata in due; non quella da contadino, oramai vivevo in un bel palazzo. Temetti per i miei figli, la terra si rivoltò per la prima volta contro di me era un avviso affisso sulla porta di casa. Ne fui io la causa, per asciugare le lacrime sul volto dei miei ragazzi: si litigavano l'amore per una delle nostre pecorella, Bianchina che però era promessa al più grande. L'altro mi supplicò di avere anch'egli la stessa pecora identica. Fu così che mi intrufolai nei tasti più intimi della natura, i mattoni stessi della vita. Riuscii infine a crearne una copia identica. Bardarok, così, si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo fatto. Lo calmai, quella volta, giurando che avrei fatto un passo indietro. Quello era l'ultimatum che mi consegnò: non potevo più infrangerlo pena la morte.
 
 Infransi anche quest'ultimo avviso quando introfulai le mie ossuta dita dentro i segreti custoditi dai miei figli.
 
