@@ -63,7 +63,7 @@ commenti:
     categoria: stile
     citazione: quando introfulai le mie ossuta dita
     testo: Refuso. «Intrufolai» e «ossute dita».
-    risolto: false
+    risolto: true
   - id: cm00009
     tipo: mentore
     autore: Claude
