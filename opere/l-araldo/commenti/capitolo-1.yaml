@@ -416,7 +416,7 @@ commenti:
     categoria: stile
     citazione: "Prima accusa: Tradimento, hai infranto il sigillo"
     testo: "Punteggiatura. Punto dopo «Tradimento»: il titolo dell'accusa resta staccato, come nella seconda."
-    risolto: false
+    risolto: true
   - id: cm00051
     tipo: mentore
     autore: Claude
