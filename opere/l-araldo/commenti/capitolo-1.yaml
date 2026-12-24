@@ -103,7 +103,7 @@ commenti:
     categoria: stile
     citazione: racconta di me a chi verrà... faranno meglio
     testo: "Refuso. «Chi verrà» è singolare, «faranno» plurale. Nel parlato di chi muore può passare; se vuoi accordarli: «a quelli che verranno... faranno meglio»."
-    risolto: false
+    risolto: true
   - id: cm00014
     tipo: mentore
     autore: Claude
