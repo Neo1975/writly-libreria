@@ -67,7 +67,7 @@ Piante putrescenti, frutti alterati e zolle di terra inaridite compaiono ora all
 
 Al termine di quelle parole, le radici di Bardarok si sollevano lungo il suolo smuovendo le zolle asfittiche di terreno. Si dirigono verso casa, verso la mia famiglia. Bitorzolute, si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove ho coltivato il mio amore per tutti loro. Le radici tornano fulminee mentre avvolgono due figure. Trattengo il respiro in una soffocata preghiera. Sono proprio loro. I miei figli avvinghiati tra quelle radici, radici della Madre terra che mi sorressero nel mio momento più buio, ora sono qui per riscuotere il tributo per i peccati che ho commesso attraverso il suo araldo. Ecco che si avvicinano di fronte a me. Ricado carponi dalla disperazione. 
 
-"Fermo, prendi me, prendi solo me! Loro sono innocenti, io ho infranto il sigillo del nostro patto. È stata solo vanità. Erano così felici, volevo che lo fossero più a lungo a lungo fino a raddoppiare i loro anni. Ho toccato tasti che non avrei dovuto suonare."
+"Fermo, prendi me, prendi solo me! Loro sono innocenti, io ho infranto il sigillo del nostro patto. È stata solo vanità. Erano così felici, volevo che lo fossero più a lungo fino a raddoppiare i loro anni. Ho toccato tasti che non avrei dovuto suonare."
 
 "La sentenza è data: morte!"
 
