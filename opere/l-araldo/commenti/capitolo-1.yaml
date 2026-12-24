@@ -79,7 +79,7 @@ commenti:
     categoria: stile
     citazione: colpevole di non essermi mai arreso ad ogni malattia
     testo: "Refuso. Il senso si rovescia: «non arrendersi a ogni malattia» vuol dire arrendersi solo a qualcuna. Possibile: «di non essermi mai arreso a nessuna malattia»."
-    risolto: false
+    risolto: true
   - id: cm00011
     tipo: mentore
     autore: Claude
