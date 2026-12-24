@@ -341,6 +341,10 @@ commenti:
         autore: Neo1975
         creato: 2026-12-24T14:41:05.476Z
         testo: No, perché se lo ripeteva al tempo, non in questo momento
+      - tipo: mentore
+        autore: Claude
+        creato: 2026-12-24T14:43:42Z
+        testo: "Se il punto è che se lo ripeteva allora, lo puoi dire apertamente: «Tutto ciò me lo ripetevo già allora: torna il contadino di una volta...». Così il passato è chiaro e sparisce il dubbio fra «è» ed «era»."
   - id: cm00042
     tipo: mentore
     autore: Claude
@@ -373,3 +377,11 @@ commenti:
     citazione: i segni di anni di vita intera
     testo: "«Anni di vita intera» si impasta. Possibile: «i segni di una vita intera»."
     risolto: true
+  - id: cm00046
+    tipo: mentore
+    autore: Claude
+    creato: 2026-12-24T14:43:42Z
+    categoria: stile
+    citazione: "più a lungo a lungo fino a raddoppiare"
+    testo: "Refuso. «A lungo» è rimasto due volte: «più a lungo, fino a raddoppiare i loro anni»."
+    risolto: false
