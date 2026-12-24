@@ -23,7 +23,7 @@ commenti:
     categoria: stile
     citazione: Ogni suono si conficcava nel mio cuore come lame di verità. Tutto ciò che aveva appena detto era quello che mi ripetevo
     testo: "Tempo verbale. Qui siamo nel processo, che è al presente. Possibile: «Ogni suono si conficca nel mio cuore [...] Tutto ciò che ha appena detto è quello che mi ripetevo». Da «mi ripetevo» in poi il passato va bene, perché è memoria."
-    risolto: false
+    risolto: true
   - id: cm00004
     tipo: mentore
     autore: Claude
