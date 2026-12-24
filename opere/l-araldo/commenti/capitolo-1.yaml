@@ -335,7 +335,7 @@ commenti:
     categoria: stile
     citazione: Tutto ciò era quello che mi ripetevo
     testo: "Tempo verbale. Il processo è al presente: «Tutto ciò è quello che mi ripetevo»."
-    risolto: false
+    risolto: true
     risposte:
       - tipo: autore
         autore: Neo1975
@@ -382,6 +382,6 @@ commenti:
     autore: Claude
     creato: 2026-12-24T14:43:42Z
     categoria: stile
-    citazione: "più a lungo a lungo fino a raddoppiare"
+    citazione: più a lungo a lungo fino a raddoppiare
     testo: "Refuso. «A lungo» è rimasto due volte: «più a lungo, fino a raddoppiare i loro anni»."
     risolto: false
