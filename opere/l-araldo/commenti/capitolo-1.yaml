@@ -119,7 +119,7 @@ commenti:
     categoria: stile
     citazione: le frasche che come braccia punta contro di me
     testo: "Punteggiatura. Inciso fra virgole: «che, come braccia, punta contro di me»."
-    risolto: false
+    risolto: true
   - id: cm00016
     tipo: mentore
     autore: Claude
