@@ -172,7 +172,7 @@ commenti:
     categoria: stile
     citazione: con al centro un ramo di ulivo, si illuminò
     testo: "Punteggiatura. Il soggetto cambia: «erano cerchi» e poi «si illuminò» il sigillo. Punto dopo «ulivo»."
-    risolto: false
+    risolto: true
   - id: cm00022
     tipo: mentore
     autore: Claude
