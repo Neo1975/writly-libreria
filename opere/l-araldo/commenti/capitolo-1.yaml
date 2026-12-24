@@ -327,7 +327,7 @@ commenti:
     categoria: stile
     citazione: le mie ossuta dita
     testo: Refuso. «Ossute dita».
-    risolto: false
+    risolto: true
   - id: cm00041
     tipo: mentore
     autore: Claude
