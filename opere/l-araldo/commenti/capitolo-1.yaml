@@ -348,7 +348,7 @@ commenti:
     categoria: stile
     citazione: colpevole di non essermi mai arreso ad nessuna malattia
     testo: "Refuso. Davanti a consonante: «a nessuna malattia»."
-    risolto: false
+    risolto: true
   - id: cm00043
     tipo: mentore
     autore: Claude
