@@ -252,7 +252,7 @@ commenti:
     categoria: stile
     citazione: Bitorzolute si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove
     testo: Punteggiatura. Virgola dopo «Bitorzolute» e prima di «dove».
-    risolto: false
+    risolto: true
   - id: cm00032
     tipo: mentore
     autore: Claude
