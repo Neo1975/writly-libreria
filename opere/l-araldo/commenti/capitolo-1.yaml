@@ -220,7 +220,7 @@ commenti:
     categoria: stile
     citazione: non potevo più infrangerlo pena la morte
     testo: Punteggiatura. Virgola prima di «pena la morte».
-    risolto: false
+    risolto: true
   - id: cm00028
     tipo: mentore
     autore: Claude
