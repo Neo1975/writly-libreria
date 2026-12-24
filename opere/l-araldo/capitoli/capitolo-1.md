@@ -3,15 +3,15 @@ id: 534i3n120q
 stato: scritto
 ---
 
-Come un verme che si nutre della terra e la insozza con le sue feci ho strisciato verso il mio patibolo. Carponi, con ginocchia e palmi insudiciati da un misto di fango e linfa, mi trovo ai piedi di un'orribile creatura. In lontananza riecheggia la sua voce tronfia che vomita parole, odio e rimpianto. Tutto il resto è sfocato, vedo solo i palmi delle mie mani. Sputa la sua ira dalle fauci e me la ritrovo sul viso. Mi pulisco e raccolgo le forze per prepararmi a quest'ultima arringa.
+Come un verme che si nutre della terra e la insozza con le sue feci, ho strisciato verso il mio patibolo. Carponi, con ginocchia e palmi insudiciati da un misto di fango e linfa, mi trovo ai piedi di un'orribile creatura. In lontananza riecheggia la sua voce tronfia che vomita parole, odio e rimpianto. Tutto il resto è sfocato, vedo solo i palmi delle mie mani. Sputa la sua ira dalle fauci e me la ritrovo sul viso. Mi pulisco e raccolgo le forze per prepararmi a quest'ultima arringa.
 
 "Bardarok, basta! Abbi pietà."
 
-La creatura, con passo pesante, disegna intorno a me un cerchio con i rami che gli escono dal tronco. La sua voce cavernosa proviene da una cavità putrescente scavata nel tempo dai funghi. Sento tutto il peso del suo biasimo attraverso le frasche che come braccia punta contro di me. Tuona la sua requisitoria.
+La creatura, con passo pesante, disegna intorno a me un cerchio con i rami che gli escono dal tronco. La sua voce cavernosa proviene da una cavità putrescente scavata nel tempo dai funghi. Sento tutto il peso del suo biasimo attraverso le frasche che, come braccia, punta contro di me. Tuona la sua requisitoria.
 
 ---
 
-"Io, prima araldo della Madre e ora il giudice sono qui per te! Prima accusa tradimento: hai infranto il sigillo."
+"Io, prima araldo della Madre e ora il giudice, sono qui per te! Prima accusa tradimento: hai infranto il sigillo."
 
 Certo il sigillo, lo ricordo bene, lavoravo ancora come contadino presso i Meist. Al tempo queste mani accarezzavano i fiori e l'erba nei prati, finché un giorno i miei figli contrassero una malattia incurabile, secondo lo speziale. Disperato, tra le lacrime, corsi senza meta nel bosco e caddi in una buca. Furono le radici di un tasso a sorreggermi in fondo a quell'oscuro luogo, poi una voce mi parlò.
 
