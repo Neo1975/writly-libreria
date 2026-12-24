@@ -127,7 +127,7 @@ commenti:
     categoria: stile
     citazione: Io, prima araldo della Madre e ora il giudice sono qui per te! Prima accusa tradimento
     testo: "Punteggiatura. Virgola dopo «giudice» e due punti dopo «accusa»: «e ora il giudice, sono qui per te! Prima accusa: tradimento». Così è uguale alla seconda e alla terza."
-    risolto: false
+    risolto: true
   - id: cm00017
     tipo: mentore
     autore: Claude
