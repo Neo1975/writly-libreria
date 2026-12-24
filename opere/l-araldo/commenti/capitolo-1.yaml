@@ -236,7 +236,7 @@ commenti:
     categoria: stile
     citazione: anche se a volte senza la tua lungimiranza
     testo: Punteggiatura. Manca il punto prima della chiusura delle virgolette.
-    risolto: false
+    risolto: true
   - id: cm00030
     tipo: mentore
     autore: Claude
