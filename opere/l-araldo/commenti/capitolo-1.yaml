@@ -135,7 +135,7 @@ commenti:
     categoria: stile
     citazione: Certo il sigillo, lo ricordo bene
     testo: Punteggiatura. «Certo, il sigillo».
-    risolto: false
+    risolto: true
     risposte:
       - tipo: autore
         autore: Neo1975
@@ -317,7 +317,7 @@ commenti:
     autore: Claude
     creato: 2026-12-24T14:36:38Z
     categoria: stile
-    citazione: "Prima accusa tradimento"
+    citazione: Prima accusa tradimento
     testo: "Punteggiatura. Della nota su questa battuta manca ancora la seconda parte: «Prima accusa: tradimento», come la seconda e la terza."
     risolto: false
   - id: cm00040
@@ -325,15 +325,15 @@ commenti:
     autore: Claude
     creato: 2026-12-24T14:36:38Z
     categoria: stile
-    citazione: "le mie ossuta dita"
-    testo: "Refuso. «Ossute dita»."
+    citazione: le mie ossuta dita
+    testo: Refuso. «Ossute dita».
     risolto: false
   - id: cm00041
     tipo: mentore
     autore: Claude
     creato: 2026-12-24T14:36:38Z
     categoria: stile
-    citazione: "Tutto ciò era quello che mi ripetevo"
+    citazione: Tutto ciò era quello che mi ripetevo
     testo: "Tempo verbale. Il processo è al presente: «Tutto ciò è quello che mi ripetevo»."
     risolto: false
   - id: cm00042
@@ -341,7 +341,7 @@ commenti:
     autore: Claude
     creato: 2026-12-24T14:36:38Z
     categoria: stile
-    citazione: "colpevole di non essermi mai arreso ad nessuna malattia"
+    citazione: colpevole di non essermi mai arreso ad nessuna malattia
     testo: "Refuso. Davanti a consonante: «a nessuna malattia»."
     risolto: false
   - id: cm00043
@@ -349,7 +349,7 @@ commenti:
     autore: Claude
     creato: 2026-12-24T14:36:38Z
     categoria: stile
-    citazione: "per i peccati che avevo commesso"
+    citazione: per i peccati che avevo commesso
     testo: "Tempo verbale. Ora che hai scritto «ora sono qui», anche questo va allineato: «che ho commesso»."
     risolto: false
   - id: cm00044
@@ -357,7 +357,7 @@ commenti:
     autore: Claude
     creato: 2026-12-24T14:36:38Z
     categoria: stile
-    citazione: "volevo che potessero esserlo più a lungo allungando la loro longevità fin del doppio"
+    citazione: volevo che potessero esserlo più a lungo allungando la loro longevità fin del doppio
     testo: "La precisazione aiuta: ora si sa che cosa ha fatto. Però «a lungo», «allungando» e «longevità» dicono tre volte la stessa cosa, e «fin del doppio» non regge. Possibile: «volevo che lo fossero più a lungo, fino a raddoppiare i loro anni»."
     risolto: false
   - id: cm00045
@@ -365,6 +365,6 @@ commenti:
     autore: Claude
     creato: 2026-12-24T14:36:38Z
     categoria: stile
-    citazione: "i segni di anni di vita intera"
+    citazione: i segni di anni di vita intera
     testo: "«Anni di vita intera» si impasta. Possibile: «i segni di una vita intera»."
     risolto: false
