@@ -204,7 +204,7 @@ commenti:
     categoria: stile
     citazione: Temetti per i miei figli, la terra si rivoltò per la prima volta contro di me era un avviso
     testo: "Punteggiatura. «Temetti per i miei figli: la terra si rivoltò per la prima volta contro di me. Era un avviso»."
-    risolto: false
+    risolto: true
   - id: cm00026
     tipo: mentore
     autore: Claude
