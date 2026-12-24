@@ -260,7 +260,7 @@ commenti:
     categoria: stile
     citazione: mentre avvolgono due figure, trattengo il respiro
     testo: Punteggiatura. Punto dopo «figure».
-    risolto: false
+    risolto: true
   - id: cm00033
     tipo: mentore
     autore: Claude
