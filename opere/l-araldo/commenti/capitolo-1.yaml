@@ -292,7 +292,7 @@ commenti:
     categoria: stile
     citazione: Le tue ultime parole, Alchimista
     testo: Punteggiatura. Il punto va dentro le virgolette, come nelle altre battute.
-    risolto: false
+    risolto: true
   - id: cm00037
     tipo: mentore
     autore: Claude
