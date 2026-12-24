@@ -5,198 +5,176 @@ commenti:
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "Da allora fui l'alchimista."
-    testo: |
-      Tempo verbale. «Fui» non segna bene il passaggio da contadino ad alchimista. Possibile: «Da quel giorno diventai l'alchimista.»
+    citazione: Da allora fui l'alchimista.
+    testo: "Tempo verbale. «Fui» non segna bene il passaggio da contadino ad alchimista. Possibile: «Da quel giorno diventai l'alchimista.»"
     risolto: false
   - id: cm00002
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "Ho provato tutti gli unguenti, le fasciature e le lozioni che avevo appreso"
-    testo: |
-      Tempo verbale. Il resto del ricordo è al passato. Il passato prossimo può restare se i tentativi arrivano fino al processo; se sono finiti prima: «Provai tutti gli unguenti».
+    citazione: Ho provato tutti gli unguenti, le fasciature e le lozioni che avevo appreso
+    testo: "Tempo verbale. Il resto del ricordo è al passato. Il passato prossimo può restare se i tentativi arrivano fino al processo; se sono finiti prima: «Provai tutti gli unguenti»."
     risolto: false
   - id: cm00003
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "Ogni suono si conficcava nel mio cuore come lame di verità. Tutto ciò che aveva appena detto era quello che mi ripetevo"
-    testo: |
-      Tempo verbale. Qui siamo nel processo, che è al presente. Possibile: «Ogni suono si conficca nel mio cuore [...] Tutto ciò che ha appena detto è quello che mi ripetevo». Da «mi ripetevo» in poi il passato va bene, perché è memoria.
+    citazione: Ogni suono si conficcava nel mio cuore come lame di verità. Tutto ciò che aveva appena detto era quello che mi ripetevo
+    testo: "Tempo verbale. Qui siamo nel processo, che è al presente. Possibile: «Ogni suono si conficca nel mio cuore [...] Tutto ciò che ha appena detto è quello che mi ripetevo». Da «mi ripetevo» in poi il passato va bene, perché è memoria."
     risolto: false
   - id: cm00004
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "nel mio momento più buio ora erano venute a riscuotere il tributo per i peccati che avevo commesso"
-    testo: |
-      Tempo verbale. Il presente del processo scivola al passato: «ora sono venute a riscuotere il tributo per i peccati che ho commesso». «Mi sorressero» resta così, è il ricordo della buca. Punteggiatura: serve una virgola dopo «buio».
+    citazione: nel mio momento più buio ora erano venute a riscuotere il tributo per i peccati che avevo commesso
+    testo: "Tempo verbale. Il presente del processo scivola al passato: «ora sono venute a riscuotere il tributo per i peccati che ho commesso». «Mi sorressero» resta così, è il ricordo della buca. Punteggiatura: serve una virgola dopo «buio»."
     risolto: false
   - id: cm00005
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "colpevole di operare per gli altri"
-    testo: |
-      Tempo verbale. Le altre colpe sono al passato («di aver amato», «di non essermi mai arreso»). Per allinearla: «colpevole di aver operato per gli altri».
+    citazione: colpevole di operare per gli altri
+    testo: "Tempo verbale. Le altre colpe sono al passato («di aver amato», «di non essermi mai arreso»). Per allinearla: «colpevole di aver operato per gli altri»."
     risolto: false
   - id: cm00006
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "meccanismi che non ti ritardavano"
-    testo: |
-      Refuso. Credo che la parola voluta sia «riguardavano».
+    citazione: meccanismi che non ti ritardavano
+    testo: Refuso. Credo che la parola voluta sia «riguardavano».
     risolto: false
   - id: cm00007
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "una delle nostre pecorella"
-    testo: |
-      Refuso. Plurale: «una delle nostre pecorelle».
+    citazione: una delle nostre pecorella
+    testo: "Refuso. Plurale: «una delle nostre pecorelle»."
     risolto: false
   - id: cm00008
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "quando introfulai le mie ossuta dita"
-    testo: |
-      Refuso. «Intrufolai» e «ossute dita».
+    citazione: quando introfulai le mie ossuta dita
+    testo: Refuso. «Intrufolai» e «ossute dita».
     risolto: false
   - id: cm00009
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "Torna a lavorare la terra e a accarezzare i fiori"
-    testo: |
-      Refuso. Meglio «e ad accarezzare», per evitare l'incontro «a a-».
+    citazione: Torna a lavorare la terra e a accarezzare i fiori
+    testo: Refuso. Meglio «e ad accarezzare», per evitare l'incontro «a a-».
     risolto: false
   - id: cm00010
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "colpevole di non essermi mai arreso ad ogni malattia"
-    testo: |
-      Refuso. Il senso si rovescia: «non arrendersi a ogni malattia» vuol dire arrendersi solo a qualcuna. Possibile: «di non essermi mai arreso a nessuna malattia».
+    citazione: colpevole di non essermi mai arreso ad ogni malattia
+    testo: "Refuso. Il senso si rovescia: «non arrendersi a ogni malattia» vuol dire arrendersi solo a qualcuna. Possibile: «di non essermi mai arreso a nessuna malattia»."
     risolto: false
   - id: cm00011
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "in pochi, sui loro corpi, compaiono i segni di anni di vita"
-    testo: |
-      Refuso. Sembra mancare una parola: «in pochi istanti». «Corpi» è appena stato detto, si può togliere: «in pochi istanti compaiono i segni di anni di vita».
+    citazione: in pochi, sui loro corpi, compaiono i segni di anni di vita
+    testo: "Refuso. Sembra mancare una parola: «in pochi istanti». «Corpi» è appena stato detto, si può togliere: «in pochi istanti compaiono i segni di anni di vita»."
     risolto: false
   - id: cm00012
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "rughe sconcerti"
-    testo: |
-      Refuso. «Sconcerti» non regge come aggettivo. Che cosa avevi in mente? Per esempio «rughe profonde».
+    citazione: rughe sconcerti
+    testo: Refuso. «Sconcerti» non regge come aggettivo. Che cosa avevi in mente? Per esempio «rughe profonde».
     risolto: false
   - id: cm00013
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "racconta di me a chi verrà... faranno meglio"
-    testo: |
-      Refuso. «Chi verrà» è singolare, «faranno» plurale. Nel parlato di chi muore può passare; se vuoi accordarli: «a quelli che verranno... faranno meglio».
+    citazione: racconta di me a chi verrà... faranno meglio
+    testo: "Refuso. «Chi verrà» è singolare, «faranno» plurale. Nel parlato di chi muore può passare; se vuoi accordarli: «a quelli che verranno... faranno meglio»."
     risolto: false
   - id: cm00014
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "la insozza con le sue feci ho strisciato"
-    testo: |
-      Punteggiatura. Virgola dopo «feci», per chiudere il paragone.
-    risolto: false
+    citazione: la insozza con le sue feci ho strisciato
+    testo: Punteggiatura. Virgola dopo «feci», per chiudere il paragone.
+    risolto: true
   - id: cm00015
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "le frasche che come braccia punta contro di me"
-    testo: |
-      Punteggiatura. Inciso fra virgole: «che, come braccia, punta contro di me».
+    citazione: le frasche che come braccia punta contro di me
+    testo: "Punteggiatura. Inciso fra virgole: «che, come braccia, punta contro di me»."
     risolto: false
   - id: cm00016
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "Io, prima araldo della Madre e ora il giudice sono qui per te! Prima accusa tradimento"
-    testo: |
-      Punteggiatura. Virgola dopo «giudice» e due punti dopo «accusa»: «e ora il giudice, sono qui per te! Prima accusa: tradimento». Così è uguale alla seconda e alla terza.
+    citazione: Io, prima araldo della Madre e ora il giudice sono qui per te! Prima accusa tradimento
+    testo: "Punteggiatura. Virgola dopo «giudice» e due punti dopo «accusa»: «e ora il giudice, sono qui per te! Prima accusa: tradimento». Così è uguale alla seconda e alla terza."
     risolto: false
   - id: cm00017
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "Certo il sigillo, lo ricordo bene"
-    testo: |
-      Punteggiatura. «Certo, il sigillo».
+    citazione: Certo il sigillo, lo ricordo bene
+    testo: Punteggiatura. «Certo, il sigillo».
     risolto: false
   - id: cm00018
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "in fondo a quell'oscuro luogo, poi una voce mi parlò"
-    testo: |
-      Punteggiatura. Due momenti distinti: punto dopo «luogo». «Poi una voce mi parlò.»
+    citazione: in fondo a quell'oscuro luogo, poi una voce mi parlò
+    testo: "Punteggiatura. Due momenti distinti: punto dopo «luogo». «Poi una voce mi parlò.»"
     risolto: false
   - id: cm00019
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "Ecco contadino, se vorrai, il mio dono"
-    testo: |
-      Punteggiatura. Il vocativo va fra virgole: «Ecco, contadino, se vorrai, il mio dono».
+    citazione: Ecco contadino, se vorrai, il mio dono
+    testo: "Punteggiatura. Il vocativo va fra virgole: «Ecco, contadino, se vorrai, il mio dono»."
     risolto: false
   - id: cm00020
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "Un sigillo dorato, prese forma sui miei palmi."
-    testo: |
-      Punteggiatura. Via la virgola fra soggetto e verbo.
+    citazione: Un sigillo dorato, prese forma sui miei palmi.
+    testo: Punteggiatura. Via la virgola fra soggetto e verbo.
     risolto: false
   - id: cm00021
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "con al centro un ramo di ulivo, si illuminò"
-    testo: |
-      Punteggiatura. Il soggetto cambia: «erano cerchi» e poi «si illuminò» il sigillo. Punto dopo «ulivo».
+    citazione: con al centro un ramo di ulivo, si illuminò
+    testo: "Punteggiatura. Il soggetto cambia: «erano cerchi» e poi «si illuminò» il sigillo. Punto dopo «ulivo»."
     risolto: false
   - id: cm00022
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "campi ingrigiti ed esanimi oramai infruttiferi"
-    testo: |
-      Punteggiatura. Virgola dopo «esanimi».
+    citazione: campi ingrigiti ed esanimi oramai infruttiferi
+    testo: Punteggiatura. Virgola dopo «esanimi».
     risolto: false
   - id: cm00023
     tipo: mentore
@@ -204,140 +182,124 @@ commenti:
     creato: 2026-12-23T19:27:43Z
     categoria: stile
     citazione: "Terza Accusa: Hai depauperato i doni della Madre"
-    testo: |
-      Punteggiatura. Per uniformità con le altre due: «Terza accusa». In fondo alla battuta il punto va dentro le virgolette, come nelle altre: «tremò."».
+    testo: 'Punteggiatura. Per uniformità con le altre due: «Terza accusa». In fondo alla battuta il punto va dentro le virgolette, come nelle altre: «tremò."».'
     risolto: false
   - id: cm00024
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "Ricordo bene il terrore, la mia casa fu spezzata in due"
-    testo: |
-      Punteggiatura. Due punti dopo «terrore».
+    citazione: Ricordo bene il terrore, la mia casa fu spezzata in due
+    testo: Punteggiatura. Due punti dopo «terrore».
     risolto: false
   - id: cm00025
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "Temetti per i miei figli, la terra si rivoltò per la prima volta contro di me era un avviso"
-    testo: |
-      Punteggiatura. «Temetti per i miei figli: la terra si rivoltò per la prima volta contro di me. Era un avviso».
+    citazione: Temetti per i miei figli, la terra si rivoltò per la prima volta contro di me era un avviso
+    testo: "Punteggiatura. «Temetti per i miei figli: la terra si rivoltò per la prima volta contro di me. Era un avviso»."
     risolto: false
   - id: cm00026
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "Bianchina che però era promessa al più grande"
-    testo: |
-      Punteggiatura. Virgola dopo «Bianchina».
+    citazione: Bianchina che però era promessa al più grande
+    testo: Punteggiatura. Virgola dopo «Bianchina».
     risolto: false
   - id: cm00027
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "non potevo più infrangerlo pena la morte"
-    testo: |
-      Punteggiatura. Virgola prima di «pena la morte».
+    citazione: non potevo più infrangerlo pena la morte
+    testo: Punteggiatura. Virgola prima di «pena la morte».
     risolto: false
   - id: cm00028
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "torna il contadino di una volta, accarezza l'erba, però queste abilità mi inebriavano"
-    testo: |
-      Punteggiatura. Punto dopo «erba»: «Però queste abilità mi inebriavano».
+    citazione: torna il contadino di una volta, accarezza l'erba, però queste abilità mi inebriavano
+    testo: "Punteggiatura. Punto dopo «erba»: «Però queste abilità mi inebriavano»."
     risolto: false
   - id: cm00029
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "anche se a volte senza la tua lungimiranza"
-    testo: |
-      Punteggiatura. Manca il punto prima della chiusura delle virgolette.
+    citazione: anche se a volte senza la tua lungimiranza
+    testo: Punteggiatura. Manca il punto prima della chiusura delle virgolette.
     risolto: false
   - id: cm00030
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "Al termine di quelle parole le radici di Bardarok"
-    testo: |
-      Punteggiatura. Virgola dopo «parole».
+    citazione: Al termine di quelle parole le radici di Bardarok
+    testo: Punteggiatura. Virgola dopo «parole».
     risolto: false
   - id: cm00031
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "Bitorzolute si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove"
-    testo: |
-      Punteggiatura. Virgola dopo «Bitorzolute» e prima di «dove».
+    citazione: Bitorzolute si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove
+    testo: Punteggiatura. Virgola dopo «Bitorzolute» e prima di «dove».
     risolto: false
   - id: cm00032
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "mentre avvolgono due figure, trattengo il respiro"
-    testo: |
-      Punteggiatura. Punto dopo «figure».
+    citazione: mentre avvolgono due figure, trattengo il respiro
+    testo: Punteggiatura. Punto dopo «figure».
     risolto: false
   - id: cm00033
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "Ecco che si avvicinano di fronte a me, ricado carponi"
-    testo: |
-      Punteggiatura. Punto dopo «me»: «Ricado carponi». Si può anche dire «si avvicinano a me».
+    citazione: Ecco che si avvicinano di fronte a me, ricado carponi
+    testo: "Punteggiatura. Punto dopo «me»: «Ricado carponi». Si può anche dire «si avvicinano a me»."
     risolto: false
   - id: cm00034
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "È stata solo vanità, erano così felici"
-    testo: |
-      Punteggiatura. Punto dopo «vanità».
+    citazione: È stata solo vanità, erano così felici
+    testo: Punteggiatura. Punto dopo «vanità».
     risolto: false
   - id: cm00035
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "bloccando il respiro fermando ogni battito del cuore"
-    testo: |
-      Punteggiatura. Virgola dopo «respiro».
+    citazione: bloccando il respiro fermando ogni battito del cuore
+    testo: Punteggiatura. Virgola dopo «respiro».
     risolto: false
   - id: cm00036
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "Le tue ultime parole, Alchimista"
-    testo: |
-      Punteggiatura. Il punto va dentro le virgolette, come nelle altre battute.
+    citazione: Le tue ultime parole, Alchimista
+    testo: Punteggiatura. Il punto va dentro le virgolette, come nelle altre battute.
     risolto: false
   - id: cm00037
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    citazione: "Ora tocca a me, quali parole potrò mai dirgli?"
-    testo: |
-      Punteggiatura. Punto dopo «me»: «Quali parole potrò mai dirgli?»
+    citazione: Ora tocca a me, quali parole potrò mai dirgli?
+    testo: "Punteggiatura. Punto dopo «me»: «Quali parole potrò mai dirgli?»"
     risolto: false
   - id: cm00038
     tipo: mentore
     autore: Claude
     creato: 2026-12-23T19:27:43Z
     categoria: stile
-    testo: |
-      Tempi verbali, refusi e punteggiatura: 5 note sui tempi, 8 su refusi e senso, 24 sulla punteggiatura. La regola da tenere: presente per il processo, passato per i ricordi. Le proposte sono possibilità, scegli tu.
+    testo: "Tempi verbali, refusi e punteggiatura: 5 note sui tempi, 8 su refusi e senso, 24 sulla punteggiatura. La regola da tenere: presente per il processo, passato per i ricordi. Le proposte sono possibilità, scegli tu."
     risolto: false
