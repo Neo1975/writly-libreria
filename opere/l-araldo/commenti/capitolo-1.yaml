@@ -284,7 +284,7 @@ commenti:
     categoria: stile
     citazione: bloccando il respiro fermando ogni battito del cuore
     testo: Punteggiatura. Virgola dopo «respiro».
-    risolto: false
+    risolto: true
   - id: cm00036
     tipo: mentore
     autore: Claude
