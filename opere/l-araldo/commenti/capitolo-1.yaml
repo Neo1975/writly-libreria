@@ -300,7 +300,7 @@ commenti:
     categoria: stile
     citazione: Ora tocca a me, quali parole potrò mai dirgli?
     testo: "Punteggiatura. Punto dopo «me»: «Quali parole potrò mai dirgli?»"
-    risolto: false
+    risolto: true
   - id: cm00038
     tipo: mentore
     autore: Claude
