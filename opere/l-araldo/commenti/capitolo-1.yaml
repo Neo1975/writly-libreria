@@ -364,7 +364,7 @@ commenti:
     categoria: stile
     citazione: volevo che potessero esserlo più a lungo allungando la loro longevità fin del doppio
     testo: "La precisazione aiuta: ora si sa che cosa ha fatto. Però «a lungo», «allungando» e «longevità» dicono tre volte la stessa cosa, e «fin del doppio» non regge. Possibile: «volevo che lo fossero più a lungo, fino a raddoppiare i loro anni»."
-    risolto: false
+    risolto: true
   - id: cm00045
     tipo: mentore
     autore: Claude
