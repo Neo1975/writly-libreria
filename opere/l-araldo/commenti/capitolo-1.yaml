@@ -212,7 +212,7 @@ commenti:
     categoria: stile
     citazione: Bianchina che però era promessa al più grande
     testo: Punteggiatura. Virgola dopo «Bianchina».
-    risolto: false
+    risolto: true
   - id: cm00027
     tipo: mentore
     autore: Claude
