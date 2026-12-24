@@ -336,6 +336,11 @@ commenti:
     citazione: Tutto ciò era quello che mi ripetevo
     testo: "Tempo verbale. Il processo è al presente: «Tutto ciò è quello che mi ripetevo»."
     risolto: false
+    risposte:
+      - tipo: autore
+        autore: Neo1975
+        creato: 2026-12-24T14:41:05.476Z
+        testo: No, perché se lo ripeteva al tempo, non in questo momento
   - id: cm00042
     tipo: mentore
     autore: Claude
