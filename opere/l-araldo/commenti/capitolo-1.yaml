@@ -408,7 +408,7 @@ commenti:
     categoria: stile
     citazione: volevo che lo fossero più a lungo fino a raddoppiare i loro anni
     testo: Punteggiatura. Virgola dopo «a lungo».
-    risolto: false
+    risolto: true
   - id: cm00050
     tipo: mentore
     autore: Claude
