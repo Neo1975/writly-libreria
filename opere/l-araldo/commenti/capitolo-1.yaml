@@ -268,7 +268,7 @@ commenti:
     categoria: stile
     citazione: Ecco che si avvicinano di fronte a me, ricado carponi
     testo: "Punteggiatura. Punto dopo «me»: «Ricado carponi». Si può anche dire «si avvicinano a me»."
-    risolto: false
+    risolto: true
   - id: cm00034
     tipo: mentore
     autore: Claude
