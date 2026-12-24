@@ -276,7 +276,7 @@ commenti:
     categoria: stile
     citazione: È stata solo vanità, erano così felici
     testo: Punteggiatura. Punto dopo «vanità».
-    risolto: false
+    risolto: true
   - id: cm00035
     tipo: mentore
     autore: Claude
