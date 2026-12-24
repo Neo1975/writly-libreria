@@ -55,7 +55,7 @@ commenti:
     categoria: stile
     citazione: una delle nostre pecorella
     testo: "Refuso. Plurale: «una delle nostre pecorelle»."
-    risolto: false
+    risolto: true
   - id: cm00008
     tipo: mentore
     autore: Claude
