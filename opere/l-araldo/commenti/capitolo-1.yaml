@@ -71,7 +71,7 @@ commenti:
     categoria: stile
     citazione: Torna a lavorare la terra e a accarezzare i fiori
     testo: Refuso. Meglio «e ad accarezzare», per evitare l'incontro «a a-».
-    risolto: false
+    risolto: true
   - id: cm00010
     tipo: mentore
     autore: Claude
