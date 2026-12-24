@@ -244,7 +244,7 @@ commenti:
     categoria: stile
     citazione: Al termine di quelle parole le radici di Bardarok
     testo: Punteggiatura. Virgola dopo «parole».
-    risolto: false
+    risolto: true
   - id: cm00031
     tipo: mentore
     autore: Claude
