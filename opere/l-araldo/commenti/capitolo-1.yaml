@@ -7,7 +7,7 @@ commenti:
     categoria: stile
     citazione: Da allora fui l'alchimista.
     testo: "Tempo verbale. «Fui» non segna bene il passaggio da contadino ad alchimista. Possibile: «Da quel giorno diventai l'alchimista.»"
-    risolto: false
+    risolto: true
   - id: cm00002
     tipo: mentore
     autore: Claude
