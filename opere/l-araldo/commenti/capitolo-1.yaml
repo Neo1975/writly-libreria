@@ -141,6 +141,10 @@ commenti:
         autore: Neo1975
         creato: 2026-12-24T09:06:31.881Z
         testo: non so io terrei la virgola dopo sigillo, un po’ come una pausa… Certo il sigillo…. Lo ricordo bene. Altrimenti dovrebbe essere Certo, ricordo bene il sigillo.
+      - tipo: mentore
+        autore: Claude
+        creato: 2026-12-24T14:36:38Z
+        testo: "La pausa ha senso: è un ricordo che riaffiora. Allora rendila visibile: «Certo il sigillo... lo ricordo bene. Lavoravo ancora come contadino presso i Meist.» La virgola dopo «Certo» non serve; il punto dopo «bene» sì, perché lì comincia un'altra frase."
   - id: cm00018
     tipo: mentore
     autore: Claude
@@ -308,3 +312,59 @@ commenti:
     categoria: stile
     testo: "Tempi verbali, refusi e punteggiatura: 5 note sui tempi, 8 su refusi e senso, 24 sulla punteggiatura. La regola da tenere: presente per il processo, passato per i ricordi. Le proposte sono possibilità, scegli tu."
     risolto: true
+  - id: cm00039
+    tipo: mentore
+    autore: Claude
+    creato: 2026-12-24T14:36:38Z
+    categoria: stile
+    citazione: "Prima accusa tradimento"
+    testo: "Punteggiatura. Della nota su questa battuta manca ancora la seconda parte: «Prima accusa: tradimento», come la seconda e la terza."
+    risolto: false
+  - id: cm00040
+    tipo: mentore
+    autore: Claude
+    creato: 2026-12-24T14:36:38Z
+    categoria: stile
+    citazione: "le mie ossuta dita"
+    testo: "Refuso. «Ossute dita»."
+    risolto: false
+  - id: cm00041
+    tipo: mentore
+    autore: Claude
+    creato: 2026-12-24T14:36:38Z
+    categoria: stile
+    citazione: "Tutto ciò era quello che mi ripetevo"
+    testo: "Tempo verbale. Il processo è al presente: «Tutto ciò è quello che mi ripetevo»."
+    risolto: false
+  - id: cm00042
+    tipo: mentore
+    autore: Claude
+    creato: 2026-12-24T14:36:38Z
+    categoria: stile
+    citazione: "colpevole di non essermi mai arreso ad nessuna malattia"
+    testo: "Refuso. Davanti a consonante: «a nessuna malattia»."
+    risolto: false
+  - id: cm00043
+    tipo: mentore
+    autore: Claude
+    creato: 2026-12-24T14:36:38Z
+    categoria: stile
+    citazione: "per i peccati che avevo commesso"
+    testo: "Tempo verbale. Ora che hai scritto «ora sono qui», anche questo va allineato: «che ho commesso»."
+    risolto: false
+  - id: cm00044
+    tipo: mentore
+    autore: Claude
+    creato: 2026-12-24T14:36:38Z
+    categoria: stile
+    citazione: "volevo che potessero esserlo più a lungo allungando la loro longevità fin del doppio"
+    testo: "La precisazione aiuta: ora si sa che cosa ha fatto. Però «a lungo», «allungando» e «longevità» dicono tre volte la stessa cosa, e «fin del doppio» non regge. Possibile: «volevo che lo fossero più a lungo, fino a raddoppiare i loro anni»."
+    risolto: false
+  - id: cm00045
+    tipo: mentore
+    autore: Claude
+    creato: 2026-12-24T14:36:38Z
+    categoria: stile
+    citazione: "i segni di anni di vita intera"
+    testo: "«Anni di vita intera» si impasta. Possibile: «i segni di una vita intera»."
+    risolto: false
