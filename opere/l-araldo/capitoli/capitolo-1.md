@@ -11,7 +11,7 @@ La creatura, con passo pesante, disegna intorno a me un cerchio con i rami che g
 
 ---
 
-"Io, prima araldo della Madre e ora il giudice, sono qui per te! Prima accusa: Tradimento. Hai infranto il sigillo."
+"Io, prima come araldo della Madre e ora come giudice, sono qui per te! Prima accusa: Tradimento. Hai infranto il sigillo."
 
 Certo il sigillo... lo ricordo bene, lavoravo ancora come contadino presso i Meist. Al tempo queste mani accarezzavano i fiori e l'erba nei prati, finché un giorno i miei figli contrassero una malattia incurabile, secondo lo speziale. Disperato, tra le lacrime, corsi senza meta nel bosco e caddi in una buca. Furono le radici di un tasso a sorreggermi in fondo a quell'oscuro luogo, poi una voce mi parlò.
 
