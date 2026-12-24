@@ -31,7 +31,7 @@ commenti:
     categoria: stile
     citazione: nel mio momento più buio ora erano venute a riscuotere il tributo per i peccati che avevo commesso
     testo: "Tempo verbale. Il presente del processo scivola al passato: «ora sono venute a riscuotere il tributo per i peccati che ho commesso». «Mi sorressero» resta così, è il ricordo della buca. Punteggiatura: serve una virgola dopo «buio»."
-    risolto: false
+    risolto: true
   - id: cm00005
     tipo: mentore
     autore: Claude
