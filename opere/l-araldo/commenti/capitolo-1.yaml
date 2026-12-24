@@ -15,7 +15,7 @@ commenti:
     categoria: stile
     citazione: Ho provato tutti gli unguenti, le fasciature e le lozioni che avevo appreso
     testo: "Tempo verbale. Il resto del ricordo è al passato. Il passato prossimo può restare se i tentativi arrivano fino al processo; se sono finiti prima: «Provai tutti gli unguenti»."
-    risolto: false
+    risolto: true
   - id: cm00003
     tipo: mentore
     autore: Claude
