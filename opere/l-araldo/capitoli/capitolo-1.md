@@ -53,7 +53,7 @@ Infransi anche quest'ultimo avviso quando intrufolai le mie ossute dita dentro i
 
 "Alchimista, smetti di manipolare la natura stessa che ti ha donato il sapere di aiutare gli altri. Dimentica e torna il contadino che eri. Torna a lavorare la terra e ad accarezzare i fiori e l'erba... altrimenti verrò e mieterò con la mia falce i tuoi cari e te... Ricordi queste parole?"
 
-Ogni suono si conficca nel mio cuore come lame di verità. Tutto ciò era quello che mi ripetevo: torna il contadino di una volta, accarezza l'erba. Però queste abilità mi inebriavano. Sapevo di poter fare e dunque facevo.
+Ogni suono si conficca nel mio cuore come una lama di verità. Tutto ciò era quello che mi ripetevo: torna il contadino di una volta, accarezza l'erba. Però queste abilità mi inebriavano. Sapevo di poter fare e dunque facevo.
 
 "Stolto, dovevi pensare all'eredità che avresti lasciato ai tuoi figli invece di soddisfare solo capricci. Ora delle tue azioni renderai conto davanti a questa giuria."
 
@@ -65,9 +65,9 @@ Piante putrescenti, frutti alterati e zolle di terra inaridite compaiono ora all
 
 "Sei sì colpevole di non guardare più al di là del tuo naso. Voi umani siete dei parassiti che devono essere estirpati. Non sei riuscito a mantenere il patto di convivenza con gli altri esseri viventi."
 
-Al termine di quelle parole, le radici di Bardarok si sollevano lungo il suolo smuovendo le zolle asfittiche di terreno. Si dirigono verso casa, verso la mia famiglia. Bitorzolute, si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove ho coltivato il mio amore per tutti loro. Le radici tornano fulminee mentre avvolgono due figure. Trattengo il respiro in una soffocata preghiera. Sono proprio loro. I miei figli avvinghiati tra quelle radici, radici della Madre terra che mi sorressero nel mio momento più buio, ora sono qui per riscuotere il tributo per i peccati che ho commesso attraverso il suo araldo. Ecco che si avvicinano di fronte a me. Ricado carponi dalla disperazione. 
+Al termine di quelle parole, le radici di Bardarok si sollevano lungo il suolo smuovendo le zolle asfittiche di terreno. Si dirigono verso casa, verso la mia famiglia. Bitorzolute, si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove ho coltivato il mio amore per tutti loro. Le radici tornano fulminee mentre avvolgono due figure. Trattengo il respiro in una soffocata preghiera. Sono proprio loro. I miei figli avvinghiati tra quelle radici, radici della Madre terra che mi sorressero nel mio momento più buio, ora sono qui , per mano del suo araldo, per riscuotere il tributo per i peccati che ho commesso. Ecco che si avvicinano di fronte a me. Ricado carponi dalla disperazione. 
 
-"Fermo, prendi me, prendi solo me! Loro sono innocenti, io ho infranto il sigillo del nostro patto. È stata solo vanità. Erano così felici, volevo che lo fossero più a lungo fino a raddoppiare i loro anni. Ho toccato tasti che non avrei dovuto suonare."
+"Fermo, prendi me, prendi solo me! Loro sono innocenti, io ho infranto il sigillo del nostro patto. È stata solo vanità. Erano così felici, volevo che lo fossero più a lungo, fino a raddoppiare i loro anni. Ho toccato tasti che non avrei dovuto suonare."
 
 "La sentenza è data: morte!"
 
