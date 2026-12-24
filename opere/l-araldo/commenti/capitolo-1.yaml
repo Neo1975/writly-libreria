@@ -319,7 +319,7 @@ commenti:
     categoria: stile
     citazione: Prima accusa tradimento
     testo: "Punteggiatura. Della nota su questa battuta manca ancora la seconda parte: «Prima accusa: tradimento», come la seconda e la terza."
-    risolto: false
+    risolto: true
   - id: cm00040
     tipo: mentore
     autore: Claude
