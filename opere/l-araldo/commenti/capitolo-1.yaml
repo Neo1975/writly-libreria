@@ -228,7 +228,7 @@ commenti:
     categoria: stile
     citazione: torna il contadino di una volta, accarezza l'erba, però queste abilità mi inebriavano
     testo: "Punteggiatura. Punto dopo «erba»: «Però queste abilità mi inebriavano»."
-    risolto: false
+    risolto: true
   - id: cm00029
     tipo: mentore
     autore: Claude
