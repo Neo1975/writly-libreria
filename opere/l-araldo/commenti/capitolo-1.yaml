@@ -148,7 +148,7 @@ commenti:
     categoria: stile
     citazione: in fondo a quell'oscuro luogo, poi una voce mi parlò
     testo: "Punteggiatura. Due momenti distinti: punto dopo «luogo». «Poi una voce mi parlò.»"
-    risolto: false
+    risolto: true
   - id: cm00019
     tipo: mentore
     autore: Claude
