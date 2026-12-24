@@ -87,7 +87,7 @@ commenti:
     categoria: stile
     citazione: in pochi, sui loro corpi, compaiono i segni di anni di vita
     testo: "Refuso. Sembra mancare una parola: «in pochi istanti». «Corpi» è appena stato detto, si può togliere: «in pochi istanti compaiono i segni di anni di vita»."
-    risolto: false
+    risolto: true
   - id: cm00012
     tipo: mentore
     autore: Claude
