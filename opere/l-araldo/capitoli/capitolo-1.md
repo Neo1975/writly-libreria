@@ -11,9 +11,9 @@ La creatura, con passo pesante, disegna intorno a me un cerchio con i rami che g
 
 ---
 
-"Io, prima araldo della Madre e ora il giudice, sono qui per te! Prima accusa tradimento: hai infranto il sigillo."
+"Io, prima araldo della Madre e ora il giudice, sono qui per te! Prima accusa: Tradimento, hai infranto il sigillo."
 
-Certo il sigillo, lo ricordo bene, lavoravo ancora come contadino presso i Meist. Al tempo queste mani accarezzavano i fiori e l'erba nei prati, finché un giorno i miei figli contrassero una malattia incurabile, secondo lo speziale. Disperato, tra le lacrime, corsi senza meta nel bosco e caddi in una buca. Furono le radici di un tasso a sorreggermi in fondo a quell'oscuro luogo, poi una voce mi parlò.
+Certo il sigillo... lo ricordo bene, lavoravo ancora come contadino presso i Meist. Al tempo queste mani accarezzavano i fiori e l'erba nei prati, finché un giorno i miei figli contrassero una malattia incurabile, secondo lo speziale. Disperato, tra le lacrime, corsi senza meta nel bosco e caddi in una buca. Furono le radici di un tasso a sorreggermi in fondo a quell'oscuro luogo, poi una voce mi parlò.
 
 "Ecco, contadino, se vorrai, il mio dono: potrai curare gli altri, ma giura che userai ciò che ti insegnerò senza piegarlo a tuo vantaggio."
 
@@ -47,7 +47,7 @@ Ed ecco che le mani tornano a bruciarmi come allora, eppure volevo solo che gli 
 
 Ricordo bene il terrore: la mia casa fu spezzata in due; non quella da contadino, oramai vivevo in un bel palazzo. Temetti per i miei figli: la terra si rivoltò per la prima volta contro di me. Era un avviso affisso sulla porta di casa. Ne fui io la causa, per asciugare le lacrime sul volto dei miei ragazzi: si litigavano l'amore per una delle nostre pecorelle, Bianchina, che però era promessa al più grande. L'altro mi supplicò di avere anch'egli la stessa pecora identica. Fu così che mi intrufolai nei tasti più intimi della natura, i mattoni stessi della vita. Riuscii infine a crearne una copia identica. Bardarok, così, si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo fatto. Lo calmai, quella volta, giurando che avrei fatto un passo indietro. Quello era l'ultimatum che mi consegnò: non potevo più infrangerlo, pena la morte.
 
-Infransi anche quest'ultimo avviso quando intrufolai le mie ossuta dita dentro i segreti custoditi dai miei figli.
+Infransi anche quest'ultimo avviso quando intrufolai le mie ossute dita dentro i segreti custoditi dai miei figli.
 
 ---
 
@@ -59,19 +59,19 @@ Ogni suono si conficca nel mio cuore come lame di verità. Tutto ciò era quello
 
 Piante putrescenti, frutti alterati e zolle di terra inaridite compaiono ora alle spalle di Bardarok come sfocate immagini di un tempo passato, anime dannate che urlano vendetta e che sono venute ad assistere all'esecuzione capitale.
 
-"Colpevole, sono colpevole di aver amato oltre ogni misura, colpevole di non essermi mai arreso ad nessuna malattia, colpevole di aver operato per gli altri, anche se a volte senza la tua lungimiranza."
+"Colpevole, sono colpevole di aver amato oltre ogni misura, colpevole di non essermi mai arreso a nessuna malattia, colpevole di aver operato per gli altri, anche se a volte senza la tua lungimiranza."
 
 ---
 
 "Sei sì colpevole di non guardare più al di là del tuo naso. Voi umani siete dei parassiti che devono essere estirpati. Non sei riuscito a mantenere il patto di convivenza con gli altri esseri viventi."
 
-Al termine di quelle parole, le radici di Bardarok si sollevano lungo il suolo smuovendo le zolle asfittiche di terreno. Si dirigono verso casa, verso la mia famiglia. Bitorzolute, si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove ho coltivato il mio amore per tutti loro. Le radici tornano fulminee mentre avvolgono due figure. Trattengo il respiro in una soffocata preghiera. Sono proprio loro. I miei figli avvinghiati tra quelle radici, radici della Madre terra che mi sorressero nel mio momento più buio, ora sono qui per riscuotere il tributo per i peccati che avevo commesso attraverso il suo araldo. Ecco che si avvicinano di fronte a me. Ricado carponi dalla disperazione. 
+Al termine di quelle parole, le radici di Bardarok si sollevano lungo il suolo smuovendo le zolle asfittiche di terreno. Si dirigono verso casa, verso la mia famiglia. Bitorzolute, si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove ho coltivato il mio amore per tutti loro. Le radici tornano fulminee mentre avvolgono due figure. Trattengo il respiro in una soffocata preghiera. Sono proprio loro. I miei figli avvinghiati tra quelle radici, radici della Madre terra che mi sorressero nel mio momento più buio, ora sono qui per riscuotere il tributo per i peccati che ho commesso attraverso il suo araldo. Ecco che si avvicinano di fronte a me. Ricado carponi dalla disperazione. 
 
-"Fermo, prendi me, prendi solo me! Loro sono innocenti, io ho infranto il sigillo del nostro patto. È stata solo vanità. Erano così felici, volevo che potessero esserlo più a lungo allungando la loro longevità fin del doppio. Ho toccato tasti che non avrei dovuto suonare."
+"Fermo, prendi me, prendi solo me! Loro sono innocenti, io ho infranto il sigillo del nostro patto. È stata solo vanità. Erano così felici, volevo che lo fossero più a lungo a lungo fino a raddoppiare i loro anni. Ho toccato tasti che non avrei dovuto suonare."
 
 "La sentenza è data: morte!"
 
-A pochi palmi dal mio viso Bardarok con le sue radici si insinua dentro di loro invadendo i polmoni, bloccando il respiro, fermando ogni battito del cuore. Uno dopo l'altro la fiamma della vita si spegne nei loro occhi. Ogni speranza si scioglie sotto le mie lacrime. I loro corpi avvizziscono in pochi istanti. Sui loro corpi compaiono i segni di anni di vita intera. Capelli ingrigiti, rughe profonde e poi solo cenere.
+A pochi palmi dal mio viso Bardarok con le sue radici si insinua dentro di loro invadendo i polmoni, bloccando il respiro, fermando ogni battito del cuore. Uno dopo l'altro la fiamma della vita si spegne nei loro occhi. Ogni speranza si scioglie sotto le mie lacrime. I loro corpi avvizziscono in pochi istanti. Sui loro corpi compaiono i segni di una vita intera. Capelli ingrigiti, rughe profonde e poi solo cenere.
 
 "Le tue ultime parole, Alchimista."
 
