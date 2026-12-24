@@ -39,7 +39,7 @@ commenti:
     categoria: stile
     citazione: colpevole di operare per gli altri
     testo: "Tempo verbale. Le altre colpe sono al passato («di aver amato», «di non essermi mai arreso»). Per allinearla: «colpevole di aver operato per gli altri»."
-    risolto: false
+    risolto: true
   - id: cm00006
     tipo: mentore
     autore: Claude
