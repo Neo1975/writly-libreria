@@ -188,7 +188,7 @@ commenti:
     categoria: stile
     citazione: "Terza Accusa: Hai depauperato i doni della Madre"
     testo: 'Punteggiatura. Per uniformità con le altre due: «Terza accusa». In fondo alla battuta il punto va dentro le virgolette, come nelle altre: «tremò."».'
-    risolto: false
+    risolto: true
   - id: cm00024
     tipo: mentore
     autore: Claude
