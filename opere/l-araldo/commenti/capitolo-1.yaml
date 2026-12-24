@@ -390,15 +390,15 @@ commenti:
     autore: Claude
     creato: 2026-12-24T14:45:40Z
     categoria: stile
-    citazione: "Ogni suono si conficca nel mio cuore come lame di verità"
+    citazione: Ogni suono si conficca nel mio cuore come lame di verità
     testo: "Accordo. «Ogni suono» è singolare: «come una lama di verità», oppure «I suoi suoni si conficcano [...] come lame»."
-    risolto: false
+    risolto: true
   - id: cm00048
     tipo: mentore
     autore: Claude
     creato: 2026-12-24T14:45:40Z
     categoria: stile
-    citazione: "per i peccati che ho commesso attraverso il suo araldo"
+    citazione: per i peccati che ho commesso attraverso il suo araldo
     testo: "Chiarezza. Così sembra che i peccati li abbia commessi attraverso l'araldo. Possibile: «ora sono qui, per mano del suo araldo, a riscuotere il tributo per i peccati che ho commesso»."
     risolto: false
   - id: cm00049
@@ -406,8 +406,8 @@ commenti:
     autore: Claude
     creato: 2026-12-24T14:45:40Z
     categoria: stile
-    citazione: "volevo che lo fossero più a lungo fino a raddoppiare i loro anni"
-    testo: "Punteggiatura. Virgola dopo «a lungo»."
+    citazione: volevo che lo fossero più a lungo fino a raddoppiare i loro anni
+    testo: Punteggiatura. Virgola dopo «a lungo».
     risolto: false
   - id: cm00050
     tipo: mentore
@@ -422,6 +422,6 @@ commenti:
     autore: Claude
     creato: 2026-12-24T14:45:40Z
     categoria: stile
-    citazione: "I loro corpi avvizziscono in pochi istanti. Sui loro corpi compaiono"
+    citazione: I loro corpi avvizziscono in pochi istanti. Sui loro corpi compaiono
     testo: "Ripetizione. «I loro corpi» torna due volte di fila: «I loro corpi avvizziscono in pochi istanti, compaiono i segni di una vita intera»."
     risolto: false
