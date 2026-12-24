@@ -156,7 +156,7 @@ commenti:
     categoria: stile
     citazione: Ecco contadino, se vorrai, il mio dono
     testo: "Punteggiatura. Il vocativo va fra virgole: «Ecco, contadino, se vorrai, il mio dono»."
-    risolto: false
+    risolto: true
   - id: cm00020
     tipo: mentore
     autore: Claude
