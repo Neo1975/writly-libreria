@@ -164,7 +164,7 @@ commenti:
     categoria: stile
     citazione: Un sigillo dorato, prese forma sui miei palmi.
     testo: Punteggiatura. Via la virgola fra soggetto e verbo.
-    risolto: false
+    risolto: true
   - id: cm00021
     tipo: mentore
     autore: Claude
