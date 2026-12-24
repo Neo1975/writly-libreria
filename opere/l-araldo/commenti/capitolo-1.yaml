@@ -356,7 +356,7 @@ commenti:
     categoria: stile
     citazione: per i peccati che avevo commesso
     testo: "Tempo verbale. Ora che hai scritto «ora sono qui», anche questo va allineato: «che ho commesso»."
-    risolto: false
+    risolto: true
   - id: cm00044
     tipo: mentore
     autore: Claude
