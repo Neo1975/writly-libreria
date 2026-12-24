@@ -136,6 +136,11 @@ commenti:
     citazione: Certo il sigillo, lo ricordo bene
     testo: Punteggiatura. «Certo, il sigillo».
     risolto: false
+    risposte:
+      - tipo: autore
+        autore: Neo1975
+        creato: 2026-12-24T09:06:31.881Z
+        testo: non so io terrei la virgola dopo sigillo, un po’ come una pausa… Certo il sigillo…. Lo ricordo bene. Altrimenti dovrebbe essere Certo, ricordo bene il sigillo.
   - id: cm00018
     tipo: mentore
     autore: Claude
