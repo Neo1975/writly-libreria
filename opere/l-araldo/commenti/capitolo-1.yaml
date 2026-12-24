@@ -47,7 +47,7 @@ commenti:
     categoria: stile
     citazione: meccanismi che non ti ritardavano
     testo: Refuso. Credo che la parola voluta sia «riguardavano».
-    risolto: false
+    risolto: true
   - id: cm00007
     tipo: mentore
     autore: Claude
