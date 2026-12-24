@@ -196,7 +196,7 @@ commenti:
     categoria: stile
     citazione: Ricordo bene il terrore, la mia casa fu spezzata in due
     testo: Punteggiatura. Due punti dopo «terrore».
-    risolto: false
+    risolto: true
   - id: cm00025
     tipo: mentore
     autore: Claude
