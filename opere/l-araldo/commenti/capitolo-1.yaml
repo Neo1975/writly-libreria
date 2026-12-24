@@ -180,7 +180,7 @@ commenti:
     categoria: stile
     citazione: campi ingrigiti ed esanimi oramai infruttiferi
     testo: Punteggiatura. Virgola dopo «esanimi».
-    risolto: false
+    risolto: true
   - id: cm00023
     tipo: mentore
     autore: Claude
