@@ -95,7 +95,7 @@ commenti:
     categoria: stile
     citazione: rughe sconcerti
     testo: Refuso. «Sconcerti» non regge come aggettivo. Che cosa avevi in mente? Per esempio «rughe profonde».
-    risolto: false
+    risolto: true
   - id: cm00013
     tipo: mentore
     autore: Claude
