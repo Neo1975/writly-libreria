@@ -448,7 +448,7 @@ commenti:
     categoria: continuità
     citazione: Mi assolsi dietro le lacrime dei miei figli
     testo: "Qui si capisce che il terremoto è un avviso e che l'alchimista va avanti lo stesso, in linea con l'accusa («anche quando la terra tremò»). Un «Eppure» davanti lo renderebbe inequivocabile: «Eppure mi assolsi...»."
-    risolto: false
+    risolto: true
   - id: cm00055
     tipo: mentore
     autore: Claude
