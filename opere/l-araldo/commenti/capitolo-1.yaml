@@ -456,7 +456,7 @@ commenti:
     categoria: stile
     citazione: dentro i segreti custoditi dai miei figli al fine di protrarre la loro giovane vita di anni ed anni
     testo: "Senza virgola sembra che i figli custodiscano i segreti per allungarsi la vita. E «al fine di protrarre» suona da documento. Possibile: «dentro i segreti custoditi dai miei figli, per allungare di anni e anni la loro giovinezza»."
-    risolto: false
+    risolto: true
   - id: cm00056
     tipo: mentore
     autore: Claude
