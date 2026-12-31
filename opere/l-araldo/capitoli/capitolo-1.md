@@ -45,9 +45,9 @@ Ed ecco che le mani tornano a bruciarmi come allora, eppure volevo solo che gli 
 
 "Terza Accusa: Hai depauperato i doni della Madre, con malizia hai infilato le tue dita in meccanismi che non ti riguardavano, anche quando la terra tremò."
 
-Ricordo bene il terrore: la mia casa fu spezzata in due; non quella da contadino, oramai vivevo in un bel palazzo. Temetti per i miei figli: la terra si rivoltò per la prima volta contro di me. Era un avviso affisso sulla porta di casa. Mi assolsi dietro le lacrime dei miei figli: litigavano per Bianchina, una dolce pecorella già promessa al primogenito, ed io colsi il pretesto per mettere le mani dove non dovevo. Frugai nei cardini stessi della vita più intimi finché non riuscii ad ottenere una copia identica. Bardarok si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo compiuto. Lo calmai, quella volta, giurando che avrei fatto un passo indietro. Quello era l'ultimatum che mi consegnò: non potevo più infrangerlo, pena la morte.
+Ricordo bene il terrore: la mia casa fu spezzata in due; non quella da contadino, oramai vivevo in un bel palazzo. Temetti per i miei figli: la terra si rivoltò per la prima volta contro di me. Era un avviso affisso sulla porta di casa. Eppure mi assolsi dietro le lacrime dei miei figli: litigavano per Bianchina, una dolce pecorella già promessa al primogenito, ed io colsi il pretesto per mettere le mani dove non dovevo. Frugai nei cardini più intimi della vita stessa finché non riuscii ad ottenere una sua copia identica. Bardarok si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo compiuto. Lo calmai, quella volta, giurando che avrei fatto un passo indietro. Quello era l'ultimatum che mi consegnò: non potevo più infrangerlo, pena la morte.
 
-Infransi però anche quest'ultimo avviso quando intrufolai le mie ossute dita dentro i segreti custoditi dai miei figli al fine di protrarre la loro giovane vita di anni ed anni.
+Infransi però anche quest'ultimo avviso quando intrufolai le mie ossute dita dentro i segreti custoditi dai miei figli, per allungare di anni e anni la loro giovinezza.
 
 ---
 
@@ -65,7 +65,7 @@ Piante putrescenti, frutti alterati e zolle di terra inaridite compaiono ora all
 
 "Sei sì colpevole di non guardare più al di là del tuo naso. Voi umani siete dei parassiti che devono essere estirpati. Non sei riuscito a mantenere il patto di convivenza con gli altri esseri viventi."
 
-Al termine di quelle parole, le radici di Bardarok si sollevano lungo il suolo smuovendo le zolle asfittiche di terreno. Si dirigono verso casa, verso la mia famiglia. Bitorzolute, si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove ho coltivato il mio amore per tutti loro. Le radici tornano fulminee mentre avvolgono due figure. Trattengo il respiro in una soffocata preghiera. Sono proprio loro. I miei figli avvinghiati tra quelle radici, radici della Madre terra che mi sorressero nel mio momento più buio, ora sono qui , per mano del suo araldo, per riscuotere il tributo per i peccati che ho commesso. Ecco che si avvicinano di fronte a me. Ricado carponi dalla disperazione. 
+Al termine di quelle parole, le radici di Bardarok si sollevano lungo il suolo smuovendo le zolle asfittiche di terreno. Si dirigono verso casa, verso la mia famiglia. Bitorzolute, si insinuano sotto le fondamenta e il pavimento del mio luogo più sacro dove ho coltivato il mio amore per tutti loro. Le radici tornano fulminee mentre avvolgono due figure. Trattengo il respiro in una soffocata preghiera. Sono proprio loro. I miei figli avvinghiati tra quelle radici, radici della Madre terra che mi sorressero nel mio momento più buio, ora sono qui, per mano del suo araldo, per riscuotere il tributo per i peccati che ho commesso. Ecco che si avvicinano di fronte a me. Ricado carponi dalla disperazione. 
 
 "Fermo, prendi me, prendi solo me! Loro sono innocenti, io ho infranto il sigillo del nostro patto. È stata solo vanità. Erano così felici, volevo che lo fossero più a lungo, fino a raddoppiare i loro anni. Ho toccato tasti che non avrei dovuto suonare."
 
