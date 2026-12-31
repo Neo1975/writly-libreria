@@ -440,7 +440,7 @@ commenti:
     categoria: stile
     citazione: finché non riuscii ad ottenere una copia identica
     testo: "Chiarezza. Manca di che cosa sia la copia: «una sua copia identica»."
-    risolto: false
+    risolto: true
   - id: cm00054
     tipo: mentore
     autore: Claude
