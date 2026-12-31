@@ -430,15 +430,15 @@ commenti:
     autore: Claude
     creato: 2026-12-31T10:29:09Z
     categoria: stile
-    citazione: "Frugai nei cardini stessi della vita più intimi"
+    citazione: Frugai nei cardini stessi della vita più intimi
     testo: "Ordine delle parole. «Più intimi» si riferisce ai cardini ma è finito dopo «vita»: «Frugai nei cardini più intimi della vita stessa»."
-    risolto: false
+    risolto: true
   - id: cm00053
     tipo: mentore
     autore: Claude
     creato: 2026-12-31T10:29:09Z
     categoria: stile
-    citazione: "finché non riuscii ad ottenere una copia identica"
+    citazione: finché non riuscii ad ottenere una copia identica
     testo: "Chiarezza. Manca di che cosa sia la copia: «una sua copia identica»."
     risolto: false
   - id: cm00054
@@ -446,7 +446,7 @@ commenti:
     autore: Claude
     creato: 2026-12-31T10:29:09Z
     categoria: continuità
-    citazione: "Mi assolsi dietro le lacrime dei miei figli"
+    citazione: Mi assolsi dietro le lacrime dei miei figli
     testo: "Qui si capisce che il terremoto è un avviso e che l'alchimista va avanti lo stesso, in linea con l'accusa («anche quando la terra tremò»). Un «Eppure» davanti lo renderebbe inequivocabile: «Eppure mi assolsi...»."
     risolto: false
   - id: cm00055
@@ -454,7 +454,7 @@ commenti:
     autore: Claude
     creato: 2026-12-31T10:29:09Z
     categoria: stile
-    citazione: "dentro i segreti custoditi dai miei figli al fine di protrarre la loro giovane vita di anni ed anni"
+    citazione: dentro i segreti custoditi dai miei figli al fine di protrarre la loro giovane vita di anni ed anni
     testo: "Senza virgola sembra che i figli custodiscano i segreti per allungarsi la vita. E «al fine di protrarre» suona da documento. Possibile: «dentro i segreti custoditi dai miei figli, per allungare di anni e anni la loro giovinezza»."
     risolto: false
   - id: cm00056
@@ -462,6 +462,6 @@ commenti:
     autore: Claude
     creato: 2026-12-31T10:29:09Z
     categoria: stile
-    citazione: "ora sono qui , per mano del suo araldo"
-    testo: "Refuso. Spazio di troppo prima della virgola."
+    citazione: ora sono qui , per mano del suo araldo
+    testo: Refuso. Spazio di troppo prima della virgola.
     risolto: false
