@@ -41,7 +41,7 @@ scene:
     titolo: Intro
     sezione: 5s1z2j2r2c
     capitolo: capitolo-1.md
-    stato: in-stesura
+    stato: scritta
     pov: 3k4i1d710q
     personaggi:
       - 3k4i1d710q
@@ -50,7 +50,7 @@ scene:
     titolo: Flashback 1
     sezione: 2t1q440g65
     capitolo: capitolo-1.md
-    stato: in-stesura
+    stato: scritta
     pov: 3k4i1d710q
     personaggi:
       - 3k4i1d710q
@@ -59,7 +59,7 @@ scene:
     titolo: Flashback 2
     sezione: 6n6b4p0w1c
     capitolo: capitolo-1.md
-    stato: in-stesura
+    stato: scritta
     pov: 3k4i1d710q
     personaggi:
       - 3k4i1d710q
@@ -68,7 +68,7 @@ scene:
     titolo: Flashback 3
     sezione: 312g215y3u
     capitolo: capitolo-1.md
-    stato: in-stesura
+    stato: scritta
     pov: 3k4i1d710q
     personaggi:
       - 3k4i1d710q
@@ -77,7 +77,7 @@ scene:
     titolo: Negoziazione
     sezione: 166x4j0w34
     capitolo: capitolo-1.md
-    stato: idea
+    stato: scritta
     pov: 3k4i1d710q
     personaggi:
       - 3k4i1d710q
@@ -86,7 +86,7 @@ scene:
     titolo: Mietitura
     sezione: 6z256z4g3h
     capitolo: capitolo-1.md
-    stato: idea
+    stato: scritta
     pov: 3k4i1d710q
     personaggi:
       - 3k4i1d710q
