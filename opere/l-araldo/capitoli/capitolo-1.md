@@ -3,7 +3,7 @@ id: 534i3n120q
 stato: scritto
 ---
 
-Come un verme che si nutre della terra e la insozza con le sue feci, ho strisciato verso il mio patibolo. Carponi, con ginocchia e palmi insudiciati da un misto di fango e linfa, mi trovo ai piedi di un'orribile creatura. In lontananza riecheggia la sua voce tronfia che vomita parole, odio e rimpianto. Tutto il resto è sfocato, vedo solo i palmi delle mie mani. Sputa la sua ira dalle fauci e me la ritrovo sul viso. Mi pulisco e raccolgo le forze per prepararmi a quest'ultima arringa.
+Come un verme che si nutre della terra e la insozza con le sue feci, ho strisciato verso il mio patibolo. Mi trovo carponi ai piedi di un'orribile creatura, con ginocchia e palmi insudiciati da un misto di fango e linfa. In lontananza riecheggia la sua voce tronfia che vomita parole, odio e rimpianto. Tutto il resto è sfocato, vedo solo i palmi delle mie mani. Sputa la sua ira dalle fauci e me la ritrovo sul viso. Mi pulisco e raccolgo le forze per prepararmi a quest'ultima arringa.
 
 "Bardarok, basta! Abbi pietà."
 
@@ -23,7 +23,7 @@ Non potevo volere di più quel giorno.
 
 Un sigillo dorato prese forma sui miei palmi. Erano cerchi concentrici con al centro un ramo di ulivo. Si illuminò scaldandomi in quella fredda e umida buca.
 
-"Cogli ora le mie bacche, e preparale con attenzione..."
+"Cogli ora le bacche di questo tasso, e preparale con attenzione..."
 
 Mentre la ricetta mi si rimescolava in testa, corsi senza fiato verso casa. Passai i giorni seguenti al loro capezzale. La gioia fu immensa quando, illuminato dalla luce dell'alba, il maggiore mi svegliò afferrandomi la mano.
 
@@ -45,9 +45,9 @@ Ed ecco che le mani tornano a bruciarmi come allora, eppure volevo solo che gli 
 
 "Terza Accusa: Hai depauperato i doni della Madre, con malizia hai infilato le tue dita in meccanismi che non ti riguardavano, anche quando la terra tremò."
 
-Ricordo bene il terrore: la mia casa fu spezzata in due; non quella da contadino, oramai vivevo in un bel palazzo. Temetti per i miei figli: la terra si rivoltò per la prima volta contro di me. Era un avviso affisso sulla porta di casa. Ne fui io la causa, per asciugare le lacrime sul volto dei miei ragazzi: si litigavano l'amore per una delle nostre pecorelle, Bianchina, che però era promessa al più grande. L'altro mi supplicò di avere anch'egli la stessa pecora identica. Fu così che mi intrufolai nei tasti più intimi della natura, i mattoni stessi della vita. Riuscii infine a crearne una copia identica. Bardarok, così, si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo fatto. Lo calmai, quella volta, giurando che avrei fatto un passo indietro. Quello era l'ultimatum che mi consegnò: non potevo più infrangerlo, pena la morte.
+Ricordo bene il terrore: la mia casa fu spezzata in due; non quella da contadino, oramai vivevo in un bel palazzo. Temetti per i miei figli: la terra si rivoltò per la prima volta contro di me. Era un avviso affisso sulla porta di casa. Mi assolsi dietro le lacrime dei miei figli: litigavano per Bianchina, una dolce pecorella già promessa al primogenito, ed io colsi il pretesto per mettere le mani dove non dovevo. Frugai nei cardini stessi della vita più intimi finché non riuscii ad ottenere una copia identica. Bardarok si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo compiuto. Lo calmai, quella volta, giurando che avrei fatto un passo indietro. Quello era l'ultimatum che mi consegnò: non potevo più infrangerlo, pena la morte.
 
-Infransi anche quest'ultimo avviso quando intrufolai le mie ossute dita dentro i segreti custoditi dai miei figli.
+Infransi però anche quest'ultimo avviso quando intrufolai le mie ossute dita dentro i segreti custoditi dai miei figli.
 
 ---
 
@@ -55,7 +55,7 @@ Infransi anche quest'ultimo avviso quando intrufolai le mie ossute dita dentro i
 
 Ogni suono si conficca nel mio cuore come una lama di verità. Tutto ciò era quello che mi ripetevo: torna il contadino di una volta, accarezza l'erba. Però queste abilità mi inebriavano. Sapevo di poter fare e dunque facevo.
 
-"Stolto, dovevi pensare all'eredità che avresti lasciato ai tuoi figli invece di soddisfare solo capricci. Ora delle tue azioni renderai conto davanti a questa giuria."
+"Stolto, dovevi pensare all'eredità che avresti lasciato ai tuoi figli invece di soddisfare solo i loro capricci. Ora delle tue azioni renderai conto davanti a questa giuria."
 
 Piante putrescenti, frutti alterati e zolle di terra inaridite compaiono ora alle spalle di Bardarok come sfocate immagini di un tempo passato, anime dannate che urlano vendetta e che sono venute ad assistere all'esecuzione capitale.
 
