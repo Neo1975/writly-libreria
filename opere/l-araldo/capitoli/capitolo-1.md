@@ -47,7 +47,7 @@ Ed ecco che le mani tornano a bruciarmi come allora, eppure volevo solo che gli 
 
 Ricordo bene il terrore: la mia casa fu spezzata in due; non quella da contadino, oramai vivevo in un bel palazzo. Temetti per i miei figli: la terra si rivoltò per la prima volta contro di me. Era un avviso affisso sulla porta di casa. Mi assolsi dietro le lacrime dei miei figli: litigavano per Bianchina, una dolce pecorella già promessa al primogenito, ed io colsi il pretesto per mettere le mani dove non dovevo. Frugai nei cardini stessi della vita più intimi finché non riuscii ad ottenere una copia identica. Bardarok si presentò da me infuriato, deciso a distruggere tutto il lavoro che avevo compiuto. Lo calmai, quella volta, giurando che avrei fatto un passo indietro. Quello era l'ultimatum che mi consegnò: non potevo più infrangerlo, pena la morte.
 
-Infransi però anche quest'ultimo avviso quando intrufolai le mie ossute dita dentro i segreti custoditi dai miei figli.
+Infransi però anche quest'ultimo avviso quando intrufolai le mie ossute dita dentro i segreti custoditi dai miei figli al fine di protrarre la loro giovane vita di anni ed anni.
 
 ---
 
